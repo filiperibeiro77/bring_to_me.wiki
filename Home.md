@@ -13,7 +13,7 @@
 
 ### Equipe do projeto:
 
-Membro|Usuário no git
+Membro|Usuário
 ------------ | -------------
 Filipe Ribeiro|[@filiperibeiro77](https://github.com/filiperibeiro77)
 Leandro Alves|[@leandrokanis](https://github.com/leandrokanis)
