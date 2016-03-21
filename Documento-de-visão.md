@@ -19,7 +19,7 @@ Afeta|Pessoas que tem interesse em produtos importados
 Cujo impacto é|A não aquisição do produto, ou a aquisição a um preço bem acima na cidade natal|
 Uma boa solução seria|Um sistema que possibilite a comunicação entre viajante e cliente
 
-##### 3.2 Sentença de Posição do Produto
+##### 2.2 Sentença de Posição do Produto
 
 Para|Todos os brasileiros 
 -----|------------------------------
@@ -28,3 +28,13 @@ O| Bring to me
 Que|Torna possível a comunicação entre viajante e cliente
 Ao contrário de|
 Nosso produto|Permite a interação entre pessoas que viajam para o exterior com pessoas que desejam algum produto existente na cidade destino do viajante
+
+##### 3. Descrição dos Envolvidos
+
+Nome|Descrição|Responsabilidades
+----|---------|------------------------------------------------------
+Emilie Morais|Membro da equipe de desenvolvimento|Desenvolver o sistema
+Edson Gomes|Membro da equipe de desenvolvimento|Desenvolver o sistema
+Hugo Martins|Membro da equipe de desenvolvimento|Desenvolver o sistema
+Ítalo Paiva|Membro da equipe de desenvolvimento|Desenvolver o sistema
+Consumidores brasileiros|São os cidadãos brasileiros que pretendem viajar, revender ou adquirir produtos do exterior 
