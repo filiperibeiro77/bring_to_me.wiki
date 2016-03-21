@@ -9,3 +9,13 @@
 >> [Documento de Arquitetura](https://github.com/filiperibeiro77/bring_to_me/wiki/Documento-de-Arquitetura)
 
 >> [Diagrama de Atores](https://github.com/filiperibeiro77/bring_to_me/wiki/Diagrama-de-Atores)
+
+
+### Equipe do projeto:
+
+Membro|Usuário no git
+------------ | -------------
+Filipe Ribeiro|[@filiperibeiro77](https://github.com/filiperibeiro77)
+Leandro Alves|[@leandrokanis](https://github.com/leandrokanis)
+Ruan Donato|[@ruandonato](https://github.com/ruandonato)
+Victor Fernandes|[@victorhmf](https://github.com/victorhmf)
