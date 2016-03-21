@@ -8,31 +8,13 @@ Data|Versão|Descrição|Autor
 ## Introdução
 
 Este documento tem como intuito explanar a função e as possibilidade que o software "Bring to me" traz à sociedade. "Bring to me" ou "Traga pra mim" em português, possibilita que pessoas que viajam para o exterior com intenção de revender produtos em sua cidade natal, se comuniquem com outras que desejem algum tipo de produto oriundo da cidade destino do viajante. Portanto este documento evidência características gerais do software e dos envolvidos.
-### Finalidade
 
-### Definições, Acrônimos e Abreviações
+#### 2. Posicionamento
+##### 2.1 Descrição do Problema
+Abaixo encontra-se uma visão geral da solução para o problema:
 
-## Posicionamento
-
-### Oportunidade de Negócios
-
-### Descrição do Problema
-
-### Sentença de Posição do Produto
-
-## Descrições dos Envolvidos e dos Usuários
-
-### Resumo dos Envolvidos
-
-### Resumo dos Usuários
-
-### Resumo dos Usuário
-
-### Ambiente do Usuário
-
-### Alternativas e Concorrência
-
-## Visão Geral do Produto
-
-### Perspectiva do Produto
-
+O problema de|comunicação entre quem viaja e quem deseja um produto importado
+-------------|-------------------------------------
+Afeta|Sociedade em geral
+Cujo impacto é|A não aquisição do produto, ou a aquisição a um preço bem acima na cidade natal|
+uma boa solução seria|Um sistema que possibilite a comunicação entre viajante e cliente
