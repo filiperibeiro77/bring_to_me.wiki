@@ -6,6 +6,6 @@
 
 >> [Regras de Negócio](https://github.com/filiperibeiro77/bring_to_me/wiki/Regras-de-Neg%C3%B3cio)
 
->> [Documento de Arquitetura]
+>> [Documento de Arquitetura](https://github.com/filiperibeiro77/bring_to_me/wiki/Documento-de-Arquitetura)
 
->> [Diagrama de Atores]
+>> [Diagrama de Atores](https://github.com/filiperibeiro77/bring_to_me/wiki/Diagrama-de-Atores)
