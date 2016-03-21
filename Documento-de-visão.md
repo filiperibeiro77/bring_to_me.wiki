@@ -3,7 +3,7 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-02/09/2015|1.0|Criação do documento|Edson Gomes, Ruan Donato
+02/09/2015|1.0|Criação do documento| Ruan Donato
 
 
 ## Introdução
