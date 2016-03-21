@@ -4,7 +4,7 @@
 
 >> [Glossário](https://github.com/filiperibeiro77/bring_to_me/wiki/Gloss%C3%A1rio)
 
->> [Regras de Negócio]
+>> [Regras de Negócio](https://github.com/filiperibeiro77/bring_to_me/wiki/Regras-de-Neg%C3%B3cio)
 
 >> [Documento de Arquitetura]
 
