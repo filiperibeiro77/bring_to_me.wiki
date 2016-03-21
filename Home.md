@@ -14,6 +14,7 @@
 ### Equipe do Projeto
 
 Membro|usuário git
+------------ | -------------
 Filipe Ribeiro	[@filiperibeiro77](https://github.com/filiperibeiro77)
 Leandro Alves	[@leandrokanis](https://github.com/leandrokanis)
 Ruan Donato	[@ruandonato]((https://github.com/ruandonato)
