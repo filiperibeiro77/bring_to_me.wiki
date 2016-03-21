@@ -11,8 +11,10 @@
 >> [Diagrama de Atores](https://github.com/filiperibeiro77/bring_to_me/wiki/Diagrama-de-Atores)
 
 
-Equipe do Projeto
+### Equipe do Projeto
 
-Membro | usuário git
-
+Membro|usuário git
+Filipe Ribeiro	[@filiperibeiro77](https://github.com/filiperibeiro77)
+Leandro Alves	[@leandrokanis](https://github.com/leandrokanis)
+Ruan Donato	[@ruandonato]((https://github.com/ruandonato)
 Victor Fernandes [@victorhmf](https://github.com/victorhmf)
