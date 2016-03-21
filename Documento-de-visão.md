@@ -15,6 +15,6 @@ Abaixo encontra-se uma visão geral da solução para o problema:
 
 O problema de|comunicação entre quem viaja e quem deseja um produto importado
 -------------|-------------------------------------
-Afeta|Sociedade em geral
+Afeta|Pessoas que tem interesse em produtos importados
 Cujo impacto é|A não aquisição do produto, ou a aquisição a um preço bem acima na cidade natal|
-uma boa solução seria|Um sistema que possibilite a comunicação entre viajante e cliente
+Uma boa solução seria|Um sistema que possibilite a comunicação entre viajante e cliente
