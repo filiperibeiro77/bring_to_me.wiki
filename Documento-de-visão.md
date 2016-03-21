@@ -33,8 +33,8 @@ Nosso produto|Permite a interação entre pessoas que viajam para o exterior com
 
 Nome|Descrição|Responsabilidades
 ----|---------|------------------------------------------------------
-Emilie Morais|Membro da equipe de desenvolvimento|Desenvolver o sistema
-Edson Gomes|Membro da equipe de desenvolvimento|Desenvolver o sistema
-Hugo Martins|Membro da equipe de desenvolvimento|Desenvolver o sistema
-Ítalo Paiva|Membro da equipe de desenvolvimento|Desenvolver o sistema
+Filipe Ribeiro|Membro da equipe de desenvolvimento|Desenvolver o sistema
+Leandro Alves|Membro da equipe de desenvolvimento|Desenvolver o sistema
+Ruan Donato|Membro da equipe de desenvolvimento|Desenvolver o sistema
+Victor Henrique|Membro da equipe de desenvolvimento|Desenvolver o sistema
 Consumidores brasileiros|São os cidadãos brasileiros que pretendem viajar, revender ou adquirir produtos do exterior|Utilizar e avaliar o produto 
