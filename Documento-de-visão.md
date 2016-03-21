@@ -7,7 +7,7 @@ Data|Versão|Descrição|Autor
 
 ## Introdução
 
-Este documento tem como intuito explanar a função e as possibilidade que o software "Bring to me" traz à sociedade. "Bring to me" ou "Traga pra mim" em português, possibilita que pessoas que viajam para o exterior com intenção de revender produtos em sua cidade natal se comuniquem com outras que desejem algum tipo de produto oriundo da cidade destino do viajante. Portanto este documento evidência características gerais do software e dos envolvidos.
+Este documento tem como intuito explanar a função e as possibilidade que o software "Bring to me" traz à sociedade. "Bring to me" ou "Traga pra mim" em português, possibilita que pessoas que viajam para o exterior com intenção de revender produtos em sua cidade natal, se comuniquem com outras que desejem algum tipo de produto oriundo da cidade destino do viajante. Portanto este documento evidência características gerais do software e dos envolvidos.
 ### Finalidade
 
 ### Definições, Acrônimos e Abreviações
