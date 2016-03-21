@@ -37,4 +37,4 @@ Emilie Morais|Membro da equipe de desenvolvimento|Desenvolver o sistema
 Edson Gomes|Membro da equipe de desenvolvimento|Desenvolver o sistema
 Hugo Martins|Membro da equipe de desenvolvimento|Desenvolver o sistema
 Ítalo Paiva|Membro da equipe de desenvolvimento|Desenvolver o sistema
-Consumidores brasileiros|São os cidadãos brasileiros que pretendem viajar, revender ou adquirir produtos do exterior 
+Consumidores brasileiros|São os cidadãos brasileiros que pretendem viajar, revender ou adquirir produtos do exterior|Utilizar e avaliar o produto 
