@@ -10,3 +10,9 @@
 
 >> [Diagrama de Atores](https://github.com/filiperibeiro77/bring_to_me/wiki/Diagrama-de-Atores)
 
+
+Equipe do Projeto
+
+Membro | usuário git
+
+Victor Fernandes [@victorhmf](https://github.com/victorhmf)
