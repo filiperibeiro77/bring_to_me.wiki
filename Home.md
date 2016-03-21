@@ -10,11 +10,3 @@
 
 >> [Diagrama de Atores](https://github.com/filiperibeiro77/bring_to_me/wiki/Diagrama-de-Atores)
 
-
-### Equipe do projeto:
-
-Membro|Usuário
-Emilie Morais [@Emiliemorais] (https://github.com/emiliemorais)
-Edson Gomes [@edinhogomes](https://github.com/edinhogomes)
-Hugo Martins [@hugomartins013](https://github.com/hugomartins013)
-Ítalo Paiva [@italopaiva](https://github.com/italopaiva)
