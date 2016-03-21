@@ -18,3 +18,13 @@ O problema de|comunicação entre quem viaja e quem deseja um produto importado
 Afeta|Pessoas que tem interesse em produtos importados
 Cujo impacto é|A não aquisição do produto, ou a aquisição a um preço bem acima na cidade natal|
 Uma boa solução seria|Um sistema que possibilite a comunicação entre viajante e cliente
+
+##### 3.2 Sentença de Posição do Produto
+
+Para|Todos os brasileiros 
+-----|------------------------------
+Que|desejam negociar produtos importados
+O| Bring to me
+Que|Torna possível a comunicação entre viajante e cliente
+Ao contrário de|
+Nosso produto|Permite a interação entre pessoas que viajam para o exterior com pessoas que desejam algum produto existente na cidade destino do viajante
