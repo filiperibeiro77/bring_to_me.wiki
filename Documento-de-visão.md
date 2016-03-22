@@ -26,7 +26,7 @@ Para|Todos os brasileiros
 Que|desejam negociar produtos importados
 O| Bring to me
 Que|Torna possível a comunicação entre viajante e cliente
-Ao contrário de|
+Ao contrário de| Cabe na mala
 Nosso produto|Permite a interação entre pessoas que viajam para o exterior com pessoas que desejam algum produto existente na cidade destino do viajante
 
 ##### 3. Descrição dos Envolvidos
