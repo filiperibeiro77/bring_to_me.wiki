@@ -51,7 +51,7 @@ Consumidores brasileiros|São os cidadãos brasileiros que pretendem viajar, rev
 
 O software será utilizado através de navegadores com acesso a internet, não necessitando de alta velocidade de acesso. Exemplo de navegadores compatíveis:
 
-Google Chrome;
+<p>Google Chrome;</p>
 Internet Explorer;
 Mozilla Firefox;
 Entre outros.
