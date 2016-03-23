@@ -66,3 +66,6 @@ Comprar produtos internacionais com preço aproximado do valor real|Alta|Viajar 
 Compartilhar informações de preços de produtos no exterior|Alta|Informações sobre preços de produtos descentralizadas|Não há|Facilitar a análise de custo benefício de um determinado produto, através de anúncios sobre o preço atual.
 Saber quais viajantes são mais confiáveis|Média|Não há maneiras de saber o nível de confiança do viajante|Não há|Permitir que os compradores avaliem os viajantes, filtrando os confiáveis.
 Visualizar os produtos mais adquiridos|Média|Não há maneiras de saber o custo benefício de se trazer determinado produto, tanto para o viajante como para o adquirinte|Não há|Identificar quais produtos são mais vendidos.
+
+##### 3.5 Alternativas de concorrência
+**Cabe na Mala -** - O Cabe na Mala é um site de entrega colaborativa, que conecta viajantes com um espacinho na mala a pessoas que desejam produtos de outros países ou estados. No Cabe na Mala você pode pedir um produto de qualquer lugar do mundo para que seja entregue na sua cidade. Ou então, você pode informar o seu destino e buscar pedidos específicos da cidade onde você se encontra. 
