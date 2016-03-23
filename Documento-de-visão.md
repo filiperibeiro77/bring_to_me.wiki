@@ -60,4 +60,4 @@ Para maior comodidade do usuário, o software também poderá ser acessado por q
 ##### 3.4 Principais Necessidades dos envolvidos
 Necessidade|Prioridade|Problema|Solução Atual|Solução Proposta
 -----------|----------|--------|-------------|----------------------------
-x|x|x|x|x
+Comprar produtos internacionais com valor aproximado do preço real|Alta|Viajar para apenas adquirir produtos importados torna-se caro|Apenas sites com anúncios de produtos|Facilitar a comunicação entre viajantes e interessados em comprar produtos importados
