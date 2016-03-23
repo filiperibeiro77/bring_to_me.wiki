@@ -65,7 +65,12 @@ Necessidade|Prioridade|Problema|Solução Atual|Solução Proposta
 Comprar produtos internacionais com preço aproximado do valor real|Alta|Viajar apenas para adquirir produtos importados torna-se caro|Site cabelamala.com possui apenas anúncios de produtos|Facilitar a comunicação entre viajantes e interessados em comprar produtos importados, através de chats.
 Compartilhar informações de preços de produtos no exterior|Alta|Informações sobre preços de produtos descentralizadas|Não há|Facilitar a análise de custo benefício de um determinado produto, através de anúncios sobre o preço atual.
 Saber quais viajantes são mais confiáveis|Média|Não há maneiras de saber o nível de confiança do viajante|Não há|Permitir que os compradores avaliem os viajantes, filtrando os confiáveis.
-Visualizar os produtos mais adquiridos|Média|Não há maneiras de saber o custo benefício de se trazer determinado produto, tanto para o viajante como para o adquirinte|Não há|Identificar quais produtos são mais vendidos.
+Visualizar os produtos mais adquiridos|Média|Não há maneiras de saber o custo benefício de se trazer determinado produto, tanto para o viajante como para o adquirente|Não há|Identificar quais produtos são mais vendidos.
 
 ##### 3.5 Alternativas de concorrência
 **Cabe na Mala -** - O Cabe na Mala é um site de entrega colaborativa, que conecta viajantes com um espaço na mala a pessoas que desejam produtos de outros países ou estados. No Cabe na Mala você pode pedir um produto de qualquer lugar do mundo para que seja entregue na sua cidade. Ou então, você pode informar o seu destino e buscar pedidos específicos da cidade onde você se encontra. 
+
+##### 4. Visão geral do produto
+
+Neste software, os viajantes poderão se comunicar com pessoas que desejam comprar produtos oriundos do exterior. Estas informações serão processadas e disponibilizadas de forma que o usuário do sistema consiga interagir com o sistema de forma simples. Desta forma, o Bring to me dependerá da alimentação de informações de quem viaja e de quem necessita de algum produto de outro país.
+---- O usuário interagirá com o sistema e encontrará chats privados entre viajante e adquirente, espaço para anúncios de lugares destino, produtos e preços médios, avaliação sobre viajantes, e informações sobre os produtos mais vendidos e comprados. Desta maneira, o Bring to me torna-se mais atrativo para as pessoas que tem interesse por este tipo de mercado.
