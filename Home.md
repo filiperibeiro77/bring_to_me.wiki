@@ -1,16 +1,16 @@
 # Bring to me
 
- [Diagrama de Atores](https://github.com/filiperibeiro77/bring_to_me/wiki/Diagrama-de-Atores)
+[Diagrama de Atores](https://github.com/filiperibeiro77/bring_to_me/wiki/Diagrama-de-Atores)
 
->> [Documento de Visão](https://github.com/filiperibeiro77/bring_to_me/wiki/Documento-de-vis%C3%A3o)
+[Documento de Visão](https://github.com/filiperibeiro77/bring_to_me/wiki/Documento-de-vis%C3%A3o)
 
->> [Documento de Arquitetura](https://github.com/filiperibeiro77/bring_to_me/wiki/Documento-de-Arquitetura)
+[Documento de Arquitetura](https://github.com/filiperibeiro77/bring_to_me/wiki/Documento-de-Arquitetura)
 
->> [Folha de Estilo](https://github.com/filiperibeiro77/bring_to_me/wiki/Folha-de-Estilo)
+[Folha de Estilo](https://github.com/filiperibeiro77/bring_to_me/wiki/Folha-de-Estilo)
 
->> [Glossário](https://github.com/filiperibeiro77/bring_to_me/wiki/Gloss%C3%A1rio)
+[Glossário](https://github.com/filiperibeiro77/bring_to_me/wiki/Gloss%C3%A1rio)
 
->> [Regras de Negócio](https://github.com/filiperibeiro77/bring_to_me/wiki/Regras-de-Neg%C3%B3cio)
+[Regras de Negócio](https://github.com/filiperibeiro77/bring_to_me/wiki/Regras-de-Neg%C3%B3cio)
 
 ### Equipe do Projeto
 
