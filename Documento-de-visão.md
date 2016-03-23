@@ -61,5 +61,4 @@ Para maior comodidade do usuário, o software também poderá ser acessado por q
 Necessidade|Prioridade|Problema|Solução Atual|Solução Proposta
 -----------|----------|--------|-------------|----------------------------
 Comprar produtos internacionais com preço aproximado do valor real|Alta|Viajar para apenas adquirir produtos importados torna-se caro|Apenas sites com anúncios de produtos, através do site www.cabenamala.com|Facilitar a comunicação entre viajantes e interessados em comprar produtos importados
------------|----------|--------|-------------|----------------------------
 Compartilhar informações preços no exterior|Média|Informações sobre preços de produtos descentralizadas|Facilitar a análise de custo benefício de um determinado produto
