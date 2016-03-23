@@ -62,7 +62,7 @@ Para maior comodidade do usuário, o software também poderá ser acessado por q
 ##### 3.4 Principais Necessidades dos envolvidos
 Necessidade|Prioridade|Problema|Solução Atual|Solução Proposta
 -----------|----------|--------|-------------|----------------------------
-Comprar produtos internacionais com preço aproximado do valor real|Alta|Viajar apenas para adquirir produtos importados torna-se caro|Site cabelamala.com possui apenas anúncios de produtos|Facilitar a comunicação entre viajantes e interessados em comprar produtos importados, através de chats.
+Comprar produtos internacionais com preço aproximado do valor real|Alta|Viajar apenas para adquirir produtos importados torna-se caro|Site cabelamala.com.br possui apenas anúncios de produtos|Facilitar a comunicação entre viajantes e interessados em comprar produtos importados, através de chats.
 Compartilhar informações de preços de produtos no exterior|Alta|Informações sobre preços de produtos descentralizadas|Não há|Facilitar a análise de custo benefício de um determinado produto, através de anúncios sobre o preço atual.
 Saber quais viajantes são mais confiáveis|Média|Não há maneiras de saber o nível de confiança do viajante|Não há|Permitir que os compradores avaliem os viajantes, filtrando os confiáveis.
 Visualizar os produtos mais adquiridos|Média|Não há maneiras de saber o custo benefício de se trazer determinado produto, tanto para o viajante como para o adquirente|Não há|Identificar quais produtos são mais vendidos.
@@ -79,10 +79,14 @@ O usuário interagirá com o sistema e encontrará chats privados entre viajante
 
 Todas as funcionalidades presentes neste projeto terão como base as informações dadas pelos usuários do software.
 
-**Exibir anúncios sobre viagens -** - O viajante poderá informar o local de destino de sua viagem, a fim de que um adquirente o solicite para alguma compra no local.
+**Exibir anúncios sobre viagens -**  O viajante poderá informar o local de destino de sua viagem, a fim de que um adquirente o solicite para alguma compra no local.
 
-**Exibir anúncios sobre produtos -** - O possível comprador informará que deseja algum produto de um determinado local, a fim de que um viajante o solicite caso for viajar para o local desejado.
+**Exibir anúncios sobre produtos -**  O possível comprador informará que deseja algum produto de um determinado local, a fim de que um viajante o solicite caso for viajar para o local desejado.
 
-**Solicitação de amizade -** - Caso o comprador ou adquirente tenha interesse em acompanhar o perfil de um destes usuários para facilitar a comunicação, haverá a possibilidade do envio de uma solicitação de amizade.
+**Solicitação de amizade -**  Caso o comprador ou adquirente tenha interesse em acompanhar o perfil de um destes usuários para facilitar a comunicação, haverá a possibilidade do envio de uma solicitação de amizade.
 
-**Chat -** - Caso o adquirente os viajante e o viajante sejam amigos no sistema, será possível a criação de um chat para que os mesmos possam se comunicar em espaço privativo.
+**Chat -**  Caso o adquirente os viajante e o viajante sejam amigos no sistema, será possível a criação de um chat para que os mesmos possam se comunicar em espaço privativo.
+
+#### 6. Referências
+
+Cabe na Mala. 2014. Disponível em: https://www.cabenamala.com.br/. Acesso em 23 de março de 2016.
