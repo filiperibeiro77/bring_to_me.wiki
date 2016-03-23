@@ -85,7 +85,7 @@ Todas as funcionalidades presentes neste projeto terão como base as informaçõ
 
 **Solicitação de amizade -**  Caso o comprador ou adquirente tenha interesse em acompanhar o perfil de um destes usuários para facilitar a comunicação, haverá a possibilidade do envio de uma solicitação de amizade.
 
-**Chat -**  Caso o adquirente os viajante e o viajante sejam amigos no sistema, será possível a criação de um chat para que os mesmos possam se comunicar em espaço privativo.
+**Chat -**  Caso o adquirente os viajante sejam amigos no sistema, será possível a criação de um chat para que os mesmos possam se comunicar em espaço privativo.
 
 #### 6. Referências
 
