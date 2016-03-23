@@ -5,7 +5,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 21/03/2016|1.0|Criação do documento| Ruan Donato
 22/03/2016|1.1|Ambiente dos usuários|Victor Henrique
-23/03/2016|1.2|Principais necessidades dos envolvidos|Ruan Donato
+23/03/2016|1.2|Refinamento do documento|Ruan Donato
 
 #### 1. Introdução
 
