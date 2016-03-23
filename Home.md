@@ -1,6 +1,6 @@
 # Bring to me
 
->> [Diagrama de Atores](https://github.com/filiperibeiro77/bring_to_me/wiki/Diagrama-de-Atores)
+ [Diagrama de Atores](https://github.com/filiperibeiro77/bring_to_me/wiki/Diagrama-de-Atores)
 
 >> [Documento de Visão](https://github.com/filiperibeiro77/bring_to_me/wiki/Documento-de-vis%C3%A3o)
 
