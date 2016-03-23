@@ -54,7 +54,7 @@ O software será utilizado através de navegadores com acesso a internet, não n
 <p>Google Chrome;</p>
 <p>Internet Explorer;</p>
 <p>Mozilla Firefox;</p>
-<p>Entre outros.</p>
+
 Para maior comodidade do usuário, o software também poderá ser acessado por qualquer smartphone com acesso à internet.
 
 ##### 3.4 Principais Necessidades dos envolvidos
@@ -62,3 +62,4 @@ Necessidade|Prioridade|Problema|Solução Atual|Solução Proposta
 -----------|----------|--------|-------------|----------------------------
 Comprar produtos internacionais com preço aproximado do valor real|Alta|Viajar apenas para adquirir produtos importados torna-se caro|Site cabelamala.com possui apenas anúncios de produtos|Facilitar a comunicação entre viajantes e interessados em comprar produtos importados, através de chats.
 Compartilhar informações de preços de produtos no exterior|Alta|Informações sobre preços de produtos descentralizadas|Não há|Facilitar a análise de custo benefício de um determinado produto, através de anúncios sobre o preço atual.
+Saber quais viajantes são mais confiáveis|Média|Não há maneiras de saber o nível de confiança do viajante|Não há|Permitir que os compradores avaliem os viajantes, filtrando os confiáveis.
