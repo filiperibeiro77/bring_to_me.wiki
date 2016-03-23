@@ -29,7 +29,9 @@ Que|Torna possível a comunicação entre viajante e cliente
 Ao contrário de| Cabe na mala
 Nosso produto|Permite a interação entre pessoas que viajam para o exterior com pessoas que desejam algum produto existente na cidade destino do viajante
 
-##### 3. Descrição dos Envolvidos
+#### 3. Descrição dos Envolvidos e dos Usuários
+
+##### 3.1 Descrição dos Envolvidos
 
 Nome|Descrição|Responsabilidades
 ----|---------|------------------------------------------------------
@@ -37,4 +39,10 @@ Filipe Ribeiro|Membro da equipe de desenvolvimento|Desenvolver o sistema
 Leandro Alves|Membro da equipe de desenvolvimento|Desenvolver o sistema
 Ruan Donato|Membro da equipe de desenvolvimento|Desenvolver o sistema
 Victor Henrique|Membro da equipe de desenvolvimento|Desenvolver o sistema
+
+
+##### 3.2 Descrição dos usuários
+
+Nome|Descrição|Responsabilidades
+----|---------|------------------------------------------------------
 Consumidores brasileiros|São os cidadãos brasileiros que pretendem viajar, revender ou adquirir produtos do exterior|Utilizar e avaliar o produto 
