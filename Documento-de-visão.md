@@ -70,7 +70,19 @@ Visualizar os produtos mais adquiridos|Média|Não há maneiras de saber o custo
 ##### 3.5 Alternativas de concorrência
 **Cabe na Mala -** - O Cabe na Mala é um site de entrega colaborativa, que conecta viajantes com um espaço na mala a pessoas que desejam produtos de outros países ou estados. No Cabe na Mala você pode pedir um produto de qualquer lugar do mundo para que seja entregue na sua cidade. Ou então, você pode informar o seu destino e buscar pedidos específicos da cidade onde você se encontra. 
 
-##### 4. Visão geral do produto
+#### 4. Visão geral do produto
 
 Neste software, os viajantes poderão se comunicar com pessoas que desejam comprar produtos oriundos do exterior. Estas informações serão processadas e disponibilizadas de forma que o usuário do sistema consiga interagir com o sistema de forma simples. Desta forma, o Bring to me dependerá da alimentação de informações de quem viaja e de quem necessita de algum produto de outro país.
----- O usuário interagirá com o sistema e encontrará chats privados entre viajante e adquirente, espaço para anúncios de lugares destino, produtos e preços médios, avaliação sobre viajantes, e informações sobre os produtos mais vendidos e comprados. Desta maneira, o Bring to me torna-se mais atrativo para as pessoas que tem interesse por este tipo de mercado.
+O usuário interagirá com o sistema e encontrará chats privados entre viajante e adquirente, espaço para anúncios de lugares destino, produtos e preços médios, avaliação sobre viajantes, e informações sobre os produtos mais vendidos e comprados. Desta maneira, o Bring to me torna-se mais atrativo para as pessoas que tem interesse por este tipo de mercado.
+
+#### 5. Recursos do produto
+
+Todas as funcionalidades presentes neste projeto terão como base as informações dadas pelos usuários do software.
+
+**Exibir anúncios sobre viagens -** - O viajante poderá informar o local de destino de sua viagem, a fim de que um adquirente o solicite para alguma compra no local.
+
+**Exibir anúncios sobre produtos -** - O possível comprador informará que deseja algum produto de um determinado local, a fim de que um viajante o solicite caso for viajar para o local desejado.
+
+**Solicitação de amizade -** - Caso o comprador ou adquirente tenha interesse em acompanhar o perfil de um destes usuários para facilitar a comunicação, haverá a possibilidade do envio de uma solicitação de amizade.
+
+**Chat -** - Caso o adquirente os viajante e o viajante sejam amigos no sistema, será possível a criação de um chat para que os mesmos possam se comunicar em espaço privativo.
