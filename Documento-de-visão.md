@@ -58,6 +58,6 @@ O software será utilizado através de navegadores com acesso a internet, não n
 Para maior comodidade do usuário, o software também poderá ser acessado por qualquer smartphone com acesso à internet.
 
 ##### 3.4 Principais Necessidades dos envolvidos
-
-------------|---------|-------------|-------------|----------------------------
-
+Necessidade|Prioridade|Problema|Solução Atual|Solução Proposta
+-----------|----------|--------|-------------|----------------------------
+x|x|x|x|x
