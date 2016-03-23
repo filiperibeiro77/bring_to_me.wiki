@@ -46,3 +46,13 @@ Victor Henrique|Membro da equipe de desenvolvimento|Desenvolver o sistema
 Nome|Descrição|Responsabilidades
 ----|---------|------------------------------------------------------
 Consumidores brasileiros|São os cidadãos brasileiros que pretendem viajar, revender ou adquirir produtos do exterior|Utilizar e avaliar o produto 
+
+##### 3.3 Ambiente dos usuários
+
+O software será utilizado através de navegadores com acesso a internet, não necessitando de alta velocidade de acesso. Exemplo de navegadores compatíveis:
+
+Google Chrome;
+Internet Explorer;
+Mozilla Firefox;
+Entre outros.
+Para maior comodidade do usuário, o software também poderá ser acessado por qualquer smartphone com acesso à internet.
