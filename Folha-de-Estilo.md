@@ -16,6 +16,8 @@
 12. [Métodos e atributos privados (Private)](https://github.com/filiperibeiro77/bring_to_me/wiki/Folha-de-Estilo/blob/master/code_stylesheet.md#12-métodos-e-atributos-privados-private)
 13. [Estilo do HTML](https://github.com/filiperibeiro77/bring_to_me/wiki/Folha-de-Estilo/blob/master/code_stylesheet.md#13-estilo-do-html)
 14. [Estilo do SASS/CSS](https://github.com/filiperibeiro77/bring_to_me/wiki/Folha-de-Estilo/blob/master/code_stylesheet.md#14-estilo-do-sasscss)
+15. [Estilo do Cabeçalho](https://github.com/filiperibeiro77/bring_to_me/wiki/Folha-de-Estilo/blob/master/code_stylesheet.md#15-estilo-do-cabecalho)
+16. [Estilo dos Comentários](https://github.com/filiperibeiro77/bring_to_me/wiki/Folha-de-Estilo/blob/master/code_stylesheet.md#14-estilo-dos-comentarios)
 
 ## 1. Introdução
 Em um projeto de software, independente de sua magnitude, é ideal que ele seja construído da melhor maneira possível. Dentre as diversas coisas 
