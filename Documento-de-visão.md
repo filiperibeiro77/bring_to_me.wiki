@@ -6,6 +6,7 @@ Data|Versão|Descrição|Autor
 21/03/2016|1.0|Criação do documento| Ruan Donato
 22/03/2016|1.1|Ambiente dos usuários|Victor Henrique
 23/03/2016|1.2|Refinamento do documento|Ruan Donato
+28/03/2016|1.3|Ambiente dos usuários|Leandro Alves
 
 #### 1. Introdução
 
@@ -54,10 +55,10 @@ Consumidores brasileiros|São os cidadãos brasileiros que pretendem viajar, rev
 O software será utilizado através de navegadores com acesso a internet, não necessitando de alta velocidade de acesso. Exemplo de navegadores compatíveis:
 
 <p>Google Chrome;</p>
-<p>Internet Explorer;</p>
+<p>Sarafi;</p>
 <p>Mozilla Firefox;</p>
 
-Para maior comodidade do usuário, o software também poderá ser acessado por qualquer smartphone com acesso à internet.
+Para maior comodidade do usuário, o software também poderá ser acessado por qualquer smartphone moderno com acesso à internet.
 
 ##### 3.4 Principais Necessidades dos envolvidos
 Necessidade|Prioridade|Problema|Solução Atual|Solução Proposta
