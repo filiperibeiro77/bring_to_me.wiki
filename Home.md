@@ -12,6 +12,8 @@
 
 [Regras de Negócio](https://github.com/filiperibeiro77/bring_to_me/wiki/Regras-de-Neg%C3%B3cio)
 
+[Política de Utilização do git]()
+
 ### Equipe do Projeto
 
 Membro|Usuário git
