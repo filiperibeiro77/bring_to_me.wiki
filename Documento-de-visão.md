@@ -7,7 +7,7 @@ Data|Versão|Descrição|Autor
 22/03/2016|1.1|Ambiente dos usuários|Victor Henrique
 23/03/2016|1.2|Refinamento do documento|Ruan Donato
 28/03/2016|1.3|Ambiente dos usuários|Leandro Alves
-30/03/2016|1.3|Refinamento de idéias|Filipe Ribeiro
+30/03/2016|1.4|Refinamento de idéias|Filipe Ribeiro
 
 #### 1. Introdução
 
@@ -87,6 +87,8 @@ Todas as funcionalidades presentes neste projeto terão como base as informaçõ
 **Solicitação de amizade -**  Caso o comprador ou adquirente tenha interesse em acompanhar o perfil de um destes usuários para facilitar a comunicação, haverá a possibilidade do envio de uma solicitação de amizade.
 
 **Chat -**  Caso o adquirente os viajante sejam amigos no sistema, será possível a criação de um chat para que os mesmos possam se comunicar em espaço privativo.
+
+**Avaliação -** Os usuários podem avaliar o quão bom foi o atendimento recebido do viajante. Isso servirá para gerações de rankings para que haja uma garantia de que se trata de um usuário confiável.
 
 #### 6. Referências
 
