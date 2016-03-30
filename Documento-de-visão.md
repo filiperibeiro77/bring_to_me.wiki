@@ -49,7 +49,7 @@ Victor Henrique|Membro da equipe de desenvolvimento|Desenvolver o sistema
 Nome|Descrição|Responsabilidades
 ----|---------|------------------------------------------------------
 Consumidores brasileiros|São os cidadãos brasileiros que pretendem adquirir produtos do exterior|Utilizar e avaliar o produto e o viajante além de interagir com outras pessoas
-Viajantes|São os cidadãos brasileiros que pretendem viajar para o exterior e estão dispostos a trazer itens importados mediante demanda para usuários interessados
+Viajantes|São os cidadãos que pretendem viajar para o exterior e estão dispostos a trazer itens importados mediante demanda para usuários interessados|Ajudar voluntariamente pessoas interessadas em novos produtos.
 ##### 3.3 Ambiente dos usuários
 
 O software será utilizado através de navegadores com acesso a internet, não necessitando de alta velocidade de acesso. Exemplo de navegadores compatíveis:
