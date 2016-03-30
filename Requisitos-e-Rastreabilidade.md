@@ -9,6 +9,8 @@ Atores:
 ------
 Problema
   * P1.  Falta de comunicação entre viajantes e consumidores de produtos importados
+
+------
   Necessidades
   * P1.N1 - Criar uma central de relacionamentos;
   * P1.N2-  Gerenciamento de produtos importados;
