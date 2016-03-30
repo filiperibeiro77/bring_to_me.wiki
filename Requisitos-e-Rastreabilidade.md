@@ -1,0 +1,32 @@
+## Requisitos levantados para a aplicação
+
+###*Versão 1.0*
+
+Atores
+Viajante
+Comprador
+
+------
+Problema
+P1.  Falta de comunicação entre viajantes e consumidores de produtos importados
+Necessidades
+P1.N1 - Criar uma central de relacionamentos;
+P1.N2-  Gerenciamento de produtos importados;
+P1.N3 - Visibilidade dos detalhes da compra;
+
+------
+Características 
+P1.N1.C1 - O sistema deve possibilitar a organização dos usuários
+P1.N1.C2 - O sistema deve permitir que haja um gerenciamento de relacionamentos entre usuários;
+P1.N2.C3 - O sistema deve possibilitar o gerenciamento dos produtos.
+P1.N3.C4 - O sistema deve fornecer relatórios referentes a compra.
+
+------
+Casos de Uso
+P1.N1.C1.UC0 - Manter Sessão (FILIPE)
+P1.N1.C1.UC1 - Manter usuário
+P1.N1.C1.UC2 - Filtrar reputação 
+P1.N1.C2.UC3 - Gerenciar relacionamentos
+P1.N2.C3.UC4 - Manter produtos
+P1.N2.C3.UC5 - Filtrar produtos
+P1.N3.C4.UC6 - Gerenciar compras
