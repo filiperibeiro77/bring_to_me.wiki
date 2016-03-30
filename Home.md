@@ -12,6 +12,8 @@
 
 [Regras de Negócio](https://github.com/filiperibeiro77/bring_to_me/wiki/Regras-de-Neg%C3%B3cio)
 
+[Requisitos e Rastreabilidade](https://github.com/filiperibeiro77/bring_to_me/wiki/Requisitos-e-Rastreabilidade)
+
 [Política de Utilização do git]()
 
 ### Equipe do Projeto
