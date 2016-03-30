@@ -14,7 +14,7 @@
 
 [Requisitos e Rastreabilidade](https://github.com/filiperibeiro77/bring_to_me/wiki/Requisitos-e-Rastreabilidade)
 
-[Política de Utilização do git]()
+[Política de Utilização do git](https://github.com/filiperibeiro77/bring_to_me/wiki/Pol%C3%ADtica-de-Utiliza%C3%A7%C3%A3o-do-Git)
 
 ### Equipe do Projeto
 
