@@ -25,10 +25,10 @@ Características
 
 ------
 Casos de Uso
-  * P1.N1.C1.UC0 - Manter Sessão (FILIPE)
-  * P1.N1.C1.UC1 - Manter usuário
-  * P1.N1.C1.UC2 - Filtrar reputação 
-  * P1.N1.C2.UC3 - Gerenciar relacionamentos
-  * P1.N2.C3.UC4 - Manter produtos
-  * P1.N2.C3.UC5 - Filtrar produtos
-  * P1.N3.C4.UC6 - Gerenciar compras
+  * P1.N1.C1.UC1 - Manter Sessão;
+  * P1.N1.C1.UC2 - Manter usuário;
+  * P1.N1.C1.UC3 - Filtrar reputação; 
+  * P1.N1.C2.UC4 - Gerenciar relacionamentos;
+  * P1.N2.C3.UC5 - Manter produtos;
+  * P1.N2.C3.UC6 - Filtrar produtos;
+  * P1.N3.C4.UC7 - Gerenciar compras;
