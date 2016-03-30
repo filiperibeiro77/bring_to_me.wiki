@@ -47,5 +47,3 @@
  O repositório Bring to Me será dividido em duas branchs principais e n branchs de funcionalidades. A branch mais estável é a denominada master onde estará a versão testada e com qualidade aceitável da aplicação. Em seguida, há a branch approval que objetiva-se armazenar o código integrado já construído para avaliação da cobertura de testes e qualidade do código. Caso esteja aceitável, após a revisão o código da master será atualizado com o da approval. As branchs de funcionalidades serão abertas com um objetivo específico e, após sua elaboração, o código produzido deverá ser atualizado na approval para revisão.
 
 ![](http://i.imgur.com/QAvK1yU.png)
-
-Ao fim de cada iteração, as branchs de funcionalidades que foram abertas anteriormente, devem ser integradas na branch approval, e quando a mesma estiver com cobertura de teste e qualidade aceitável, deverá ser atualizada a master.
