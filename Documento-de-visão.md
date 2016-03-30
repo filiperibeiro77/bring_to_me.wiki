@@ -7,6 +7,7 @@ Data|Versão|Descrição|Autor
 22/03/2016|1.1|Ambiente dos usuários|Victor Henrique
 23/03/2016|1.2|Refinamento do documento|Ruan Donato
 28/03/2016|1.3|Ambiente dos usuários|Leandro Alves
+30/03/2016|1.3|Refinamento de idéias|Filipe Ribeiro
 
 #### 1. Introdução
 
@@ -19,8 +20,7 @@ Abaixo encontra-se uma visão geral da solução para o problema:
 O problema de|comunicação entre quem viaja e quem deseja um produto importado
 -------------|-------------------------------------
 Afeta|Pessoas que tem interesse em produtos importados
-Cujo impacto é|A não aquisição do produto, ou a aquisição a um preço bem acima na cidade natal|
-Uma boa solução seria|Um sistema que possibilite a comunicação entre viajante e cliente
+Cujo impacto é|A não aquisição do produto, ou a aquisição de um produto com preço mais elevado em território nacional|Uma boa solução seria|Um sistema que promova a interação entre pessoas que querem produtos e outra que vá viajar
 
 ##### 2.2 Sentença de Posição do Produto
 
@@ -48,8 +48,8 @@ Victor Henrique|Membro da equipe de desenvolvimento|Desenvolver o sistema
 
 Nome|Descrição|Responsabilidades
 ----|---------|------------------------------------------------------
-Consumidores brasileiros|São os cidadãos brasileiros que pretendem viajar, revender ou adquirir produtos do exterior|Utilizar e avaliar o produto 
-
+Consumidores brasileiros|São os cidadãos brasileiros que pretendem adquirir produtos do exterior|Utilizar e avaliar o produto e o viajante além de interagir com outras pessoas
+Viajantes|São os cidadãos brasileiros que pretendem viajar para o exterior e estão dispostos a trazer itens importados mediante demanda para usuários interessados
 ##### 3.3 Ambiente dos usuários
 
 O software será utilizado através de navegadores com acesso a internet, não necessitando de alta velocidade de acesso. Exemplo de navegadores compatíveis:
@@ -65,7 +65,7 @@ Necessidade|Prioridade|Problema|Solução Atual|Solução Proposta
 -----------|----------|--------|-------------|----------------------------
 Comprar produtos internacionais com preço aproximado do valor real|Alta|Viajar apenas para adquirir produtos importados torna-se caro|Site cabelamala.com.br possui apenas anúncios de produtos|Facilitar a comunicação entre viajantes e interessados em comprar produtos importados, através de chats.
 Compartilhar informações de preços de produtos no exterior|Alta|Informações sobre preços de produtos descentralizadas|Não há|Facilitar a análise de custo benefício de um determinado produto, através de anúncios sobre o preço atual.
-Saber quais viajantes são mais confiáveis|Média|Não há maneiras de saber o nível de confiança do viajante|Não há|Permitir que os compradores avaliem os viajantes, filtrando os confiáveis.
+Saber quais viajantes são mais confiáveis|Média|Não há maneiras de saber o nível de confiança do viajante|Não há|Permitir que os compradores avaliem os viajantes, filtrando aqueles que possuem melhor reputação.
 Visualizar os produtos mais adquiridos|Média|Não há maneiras de saber o custo benefício de se trazer determinado produto, tanto para o viajante como para o adquirente|Não há|Identificar quais produtos são mais vendidos.
 
 ##### 3.5 Alternativas de concorrência
