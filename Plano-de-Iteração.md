@@ -23,7 +23,9 @@ A finalidade desse documento é descrever o que será feito nesta iteração.
 Este documento tem como objetivo levantar o cronograma das atividades a serem executadas, exibindo assim os artefatos e seus respectivos proprietários, assim como tratar dos recursos, casos de uso e critérios de avaliação do Bring to ME.
 
 ### 2. Plano
-..
+
+![](http://i.imgur.com/ur5tbCb.png)
+
 ### 3. Recursos
 ..
 ### 4.Casos de Uso
