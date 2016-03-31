@@ -13,11 +13,16 @@ Esse artefato descreve o planejamento da 1ª iteração do Bring to Me.
 A finalidade desse documento é descrever o que será feito nesta iteração.
 
 #### 1.2 Escopo
-..
+Está sendo utilizado no processo de desenvolvimento do Bring to Me o Processo Unificado Ágil(AUP), esse processo ocorre em várias fases(Concepção, Elaboração, Construção e Transição), sendo que em cada fase, há uma ou mais iterações, logo, o escopo desse documento é a definição da 1ª iteração que está presente na fase de Concepção.
+
 #### 1.3 Definições, Acrônimos e Abreviações
 ..
 #### 1.4 Referências
-..
+
+* [Documento de Visão](https://github.com/filiperibeiro77/bring_to_me/wiki/Documento-de-vis%C3%A3o)
+
+* [Plano de Desenvolvimento de Software](https://github.com/filiperibeiro77/bring_to_me/wiki/Plano-de-Desenvolvimento-de-Software)
+
 #### 1.5 Visão Geral
 
 Este documento tem como objetivo levantar o cronograma das atividades a serem executadas, exibindo assim os artefatos e seus respectivos proprietários, assim como tratar dos recursos, casos de uso e critérios de avaliação do Bring to ME.
