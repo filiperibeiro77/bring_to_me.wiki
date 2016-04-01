@@ -32,3 +32,5 @@ Casos de Uso
   * P1.N2.C3.UC5 - Manter produtos;
   * P1.N2.C3.UC6 - Filtrar produtos;
   * P1.N3.C4.UC7 - Gerenciar compras;
+
+![Bring to me](https://uploaddeimagens.com.br/imagens/rastreabilidade-png)
