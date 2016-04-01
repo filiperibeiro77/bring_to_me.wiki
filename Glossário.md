@@ -14,8 +14,7 @@ Este documento elucida os termos utilizados por quem está envolvido no ambiente
 
 ##### 1.1               Finalidade
 
-O objetivo da criação deste documento, é o mesmo seja utilizado de modo definir a terminologia do domínio do problema e explicar quais termos que podem ser desconhecidos para o leitor. Estes termos podem constar nas descrições de caso de uso ou em outros documentos do projeto. Frequentemente, este documento poderá ser usado como dicionário de dados informal, capturando definições de dados presentes nos casos de uso envolvidos no projeto Bring to me.
-
+O objetivo da criação deste documento, é o mesmo seja utilizado de modo a definir a terminologia do domínio do problema e explicar quais termos que podem ser desconhecidos para o leitor. Estes termos podem constar nas descrições de caso de uso ou em outros documentos do projeto. Frequentemente, este documento poderá ser usado como dicionário de dados informal para os envolvidos no projeto Bring to me
 ##### 1.2               Escopo
 Este Glossário influencia nos seguintes artefatos:
 
