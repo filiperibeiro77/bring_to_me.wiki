@@ -1,4 +1,4 @@
-# **Especificação de caso de Uso - Alterar Usuário**
+# **Especificação de caso de Uso - Alterar Perfil**
 
 ##  ***Bring to Me***
    
@@ -9,7 +9,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 31/03/2016| 1.0 |Elaboração do documento |Ruan Donato
 
-#### 1. Caso de Uso: UC01 - Alterar Usuário
+#### 1. Caso de Uso: UC01 - Alterar Perfil
 
 ##### 1.2 Breve Descrição
 
