@@ -18,7 +18,8 @@ O _Bring to Me_ possui uma proposta de arquitetura desenvolvida em três camadas
 * A camada _View_ (Visão): Essa camada têm a função de exibir, de forma gráfica, tudo que o usuário precisa saber para usar a aplicação da melhor forma, não havendo necessidade de entrar em contato com o código-fonte e com uma visão mais técnica.
 
 Na imagem abaixo pode ser vista a estrutura de comunicação estabelecida entre as camadas.
-COLOCAR IMAGEM EXEMPLO MVC
+
+![](http://csharpcorner.mindcrackerinc.netdna-cdn.com/UploadFile/3d39b4/Asp-Net-mvc-introduction/Images/MVC-Introduction2.jpg)
 
 -----------
 #### 3. Metas e Restrições de Arquitetura
