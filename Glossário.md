@@ -43,12 +43,4 @@ Para este Glossário foram utilizados os seguintes artefatos:
 
 **Definição:** Termo referente ao produto que um comprador deseja comprar de um viajante.
 
-**Exemplo:** Thiago - Desejo iphone, Ruan - Desejo Macbook.
-
-##### 2.4 Certificado
-
-**Definição:** Termo referente a uma declaração de conclusão do curso por um aluno.
-
-
 **Exemplo:** Iphone, Macbook, Slackline.
-
