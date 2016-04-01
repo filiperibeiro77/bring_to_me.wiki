@@ -26,6 +26,7 @@ Este caso de uso permite ao Usuário realizar um acesso ao sistema através de u
 4. O sistema verifica as informações
 5. O usuário insere os dados nos campos;
 6. O sistema autoriza o login
+7. O sistema exibe uma mensagem confirmando a operação [ME01]
 
 ##### 3.2 Fluxos Alternativos
 
@@ -40,24 +41,27 @@ Este caso de uso permite ao Usuário realizar um acesso ao sistema através de u
 **FA - 02 - O usuário desiste de realizar o login**
 
 1. Usuário sai da página de login
-2. Caso de uso é encerrado.
+2. O sistema exibe uma mensagem confirmando a operação [ME02]
+3. Caso de uso é encerrado.
 
 ##### 3.3 Fluxo de Exceção
 
 ###### 3.3.1 Primeiro Fluxo de Exceção
 
 **FE1 - O usuário preenche o campo _username_ de maneira errada**
+
 1. No passo 3 do fluxo básico, o usuário preenche o campo _Username_ com um nome inexistente
 1. O sistema verifica as informações
-3. O sistema retorna uma mensagem de erro
+3. O sistema exibe uma mensagem de erro [ME03]
 4. O fluxo retorna ao passo 2 do fluxo básico
 
 ###### 3.3.2 Segundo Fluxo de Exceção
 
 **FE2 - O Usuário preenche o campo password errado**
+
 1. No passo 3 do fluxo básico, o usuário preenche o campo _password_ de maneira errada.
 2. O sistema verifica as informações
-3. O sistema exibe uma mensagem de erro
+3. O sistema exibe uma mensagem de erro [ME04]
 4. O fluxo retorna ao passo 2 do fluxo básico
 
 #### 4. Pré-Condições
@@ -70,7 +74,11 @@ Redirecionamento para aplicação
 
 #### 6.  MENSAGENS
 
-1. [ME01] – 
+1. [ME01] – "O login foi realizado com sucesso"
+1. [ME02] – "O logout foi realizado com sucesso"
+1. [ME03] – "Usuário não encontrado"
+1. [ME04] – "Senha Incorreta"
+
 
 #### 7. REGRAS DE NEGÓCIO
 
