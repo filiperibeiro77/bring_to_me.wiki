@@ -16,7 +16,8 @@ A finalidade desse documento é descrever o que será feito nesta iteração.
 Está sendo utilizado no processo de desenvolvimento do Bring to Me o Processo Unificado Ágil(AUP), esse processo ocorre em várias fases(Concepção, Elaboração, Construção e Transição), sendo que em cada fase, há uma ou mais iterações, logo, o escopo desse documento é a definição da 1ª iteração que está presente na fase de Concepção.
 
 #### 1.3 Definições, Acrônimos e Abreviações
-..
+Consultar [Glossário](https://github.com/filiperibeiro77/bring_to_me/wiki/Gloss%C3%A1rio).
+
 #### 1.4 Referências
 
 * [Documento de Visão](https://github.com/filiperibeiro77/bring_to_me/wiki/Documento-de-vis%C3%A3o)
