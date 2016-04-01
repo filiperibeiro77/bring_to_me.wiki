@@ -15,6 +15,8 @@ O _Bring to Me_ possui uma proposta de arquitetura desenvolvida em três camadas
 
 * A camada _Controller_ (Controladora): Essa camada é responsável por gerenciar a maneira que se comunicarão as camadas _View_ e _Model_. Essa comunicação é feita por meio de solicitações dos usuários, as quais são efetuadas na camada _View_. A _controller_ faz todas as operações necessárias para retornar o resultado desejado ao usuário.
 
+* A camada _View_ (Visão): Essa camada têm a função de exibir, de forma gráfica, tudo que o usuário precisa saber para usar a aplicação da melhor forma, não havendo necessidade de entrar em contato com o código-fonte e com uma visão mais técnica.
+
 Na imagem abaixo pode ser vista a estrutura de comunicação estabelecida entre as camadas.
 -----------
 #### 3. Metas e Restrições de Arquitetura
