@@ -1,6 +1,6 @@
 ##  ***B2M***
    
-### **Versão 1.1**
+### **Versão 1.3**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
