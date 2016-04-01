@@ -43,7 +43,7 @@ Este documento tem como objetivo levantar o cronograma das atividades a serem ex
 
 [UC04- Excluir Usuário]()
 
-[UC05- Efetuar Login]()
+[UC05- Efetuar Login](https://github.com/filiperibeiro77/bring_to_me/wiki/UC05-Realizar-Login)
 
 [UC06- Efetuar Logout]()
 
