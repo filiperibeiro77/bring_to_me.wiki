@@ -85,8 +85,5 @@ Redirecionamento para aplicação
 
 Atributo|Formato|Obrigatoriedade
 ----|---------|------------------------------------------------------
-||
-||
-||
-||
-||
+Username|Texto|Sim
+Password|Texto|Sim
