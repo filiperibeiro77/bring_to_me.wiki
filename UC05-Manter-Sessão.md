@@ -16,6 +16,7 @@ Data|Versão|Descrição|Autor
 Este caso de uso permite ao Usuário realizar um acesso ao sistema através de um login.
 
 #### 2. Atores 
+Usuário
 
 #### 3. Fluxo de Eventos
 
