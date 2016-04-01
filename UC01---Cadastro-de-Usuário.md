@@ -62,3 +62,12 @@ Não existem pré-condições.
 1. [ME01] – “Dados preenchidos incorretamente”. 
 2. [ME02] – “Usuário cadastrado com sucesso”.
 
+#### 7. REGRAS DE NEGÓCIO
+
+Atributo|Formato|Obrigatoriedade
+----|---------|------------------------------------------------------
+Nome|Texto|Sim
+Telefone|(X)(XXX)XXX-XXXX|Não
+E-mail|texto@texto.texto|Sim
+Endereço|Texto|Sim
+Senha|-|Sim
