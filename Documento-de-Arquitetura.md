@@ -9,7 +9,13 @@ Esse documento apresenta uma visão acerca da arquitetura de software que será 
 
 -----------
 #### 2. Representação da Arquitetura
+O _Bring to Me_ possui uma proposta de arquitetura desenvolvida em três camadas: _Model, View_ e _Controller_
 
+* A camada _Model_ (Modelo): Essa camada é a que possui os primeiros pensamentos referentes solução do problema a ser resolvido, apresentando informações pré-estabelecidas, tais como as atributos inerentes a cada classe.
+
+* A camada _Controller_ (Controladora): Essa camada é responsável por gerenciar a maneira que se comunicarão as camadas _View_ e _Model_. Essa comunicação é feita por meio de solicitações dos usuários, as quais são efetuadas na camada _View_. A _controller_ faz todas as operações necessárias para retornar o resultado desejado ao usuário.
+
+Na imagem abaixo pode ser vista a estrutura de comunicação estabelecida entre as camadas.
 -----------
 #### 3. Metas e Restrições de Arquitetura
 O produto possui algumas restrições referentes a arquitetura, restrições essas criadas pela equipe de desenvolvimento de forma que melhor atenda as necessidades tanto da aplicação como da equipe. As restrições são:
