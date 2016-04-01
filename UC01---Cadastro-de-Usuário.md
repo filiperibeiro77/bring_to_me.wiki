@@ -29,11 +29,11 @@ Compradores
 
 ii. Cadastrar-se.
  
-2. O sistema solicita os campos necessários para preenchimento. [RN01]
-3. O usuário preenche os campos e solicita a confirmação do cadastro. [RN01][ME01]
-4. O sistema realiza a validação dos dado preenchidos. [FE01][RN01]
+2. O sistema solicita os campos necessários para preenchimento. #######[RN01]
+3. O usuário preenche os campos e solicita a confirmação do cadastro. #######[RN01]#######[ME01]
+4. O sistema realiza a validação dos dado preenchidos. #######[FE01]#######[RN01]
 5. O sistema gera uma senha e um login para o usuário. 
-6. O sistema registra o cadastro o cadastro do usuário, apresentando uma mensagem de confirmação de cadastro. [ME02]
+6. O sistema registra o cadastro o cadastro do usuário, apresentando uma mensagem de confirmação de cadastro. #######[ME02]
 7. O caso de uso é encerrado.
 
 
@@ -47,9 +47,9 @@ Não há fluxos alternativos.
 
 Esse fluxo de exceção pode ser chamado pelo passo 3 do fluxo básico.
 
-1. O sistema encontra algum erro no formato dos dados. [RN01]
+1. O sistema encontra algum erro no formato dos dados. #######[RN01]
  
-2. O sistema apresenta uma mensagem de erro informando o campo incorreto. [ME01]
+2. O sistema apresenta uma mensagem de erro informando o campo incorreto. #######[ME01]
 
 3. O caso de uso retorna ao fluxo de origem.
 
