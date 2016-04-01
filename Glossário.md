@@ -37,10 +37,10 @@ Para este Glossário foram utilizados os seguintes artefatos:
 
 **Definição:** Termo referente a uma pessoa que deseja comprar algum produto de fora do Brasil.
 
-**Exemplo:** Thiago - Desejo iphone, Ruan - Desejo Macbook.
+**Exemplo:** Thiago - Desejo iPhone, Ruan - Desejo Macbook.
 
 ##### 2.3 Produto
 
 **Definição:** Termo referente ao produto que um comprador deseja comprar de um viajante.
 
-**Exemplo:** Iphone, Macbook, Slackline.
+**Exemplo:** iPhone, Macbook, Slackline.
