@@ -54,17 +54,19 @@ Este caso de uso permite ao Usuário realizar um acesso ao sistema através de u
 
 ###### 3.3.2 Segundo Fluxo de Exceção
 
-**FE2 - O Funcionário preenche o campo password errado**
-1. No passo 3 do fluxo básico, o funcionário preenche o campo _password_ errado.
+**FE2 - O Usuário preenche o campo password errado**
+1. No passo 3 do fluxo básico, o usuário preenche o campo _password_ de maneira errada.
 2. O sistema verifica as informações
-3. O sistema retorna uma mensagem de erro
+3. O sistema exibe uma mensagem de erro
 4. O fluxo retorna ao passo 2 do fluxo básico
 
 #### 4. Pré-Condições
 
-Não existem pré-condições.
+O usuário deve acessar a página de login
 
 #### 5. Pós-Condições
+
+Redirecionamento para aplicação
 
 #### 6.  MENSAGENS
 
