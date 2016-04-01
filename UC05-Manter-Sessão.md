@@ -1,4 +1,4 @@
-# **Especificação de caso de Uso - Realizar Login**
+# **Especificação de caso de Uso - Manter Sessão**
 
 ##  ***Bring to Me***
    
