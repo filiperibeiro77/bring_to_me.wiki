@@ -26,7 +26,7 @@ O produto possui algumas restrições referentes a arquitetura, restrições ess
 * Será desenvolvido na linguagem de programação Ruby on Rails, Ruby 2.3.0 e Rails 4.2.6;
 * Deve utilizar um Banco de Dados do tipo relacional, sqlite3;
 * Por se tratar de uma aplicação web, quando o produto atingir um certo grau de maturidade ele sera publicado na rede, de modo que o usuário só terá acesso ao mesmo quando estiver online.
-* O emprego do padrão MVC (Model, View e Controller) é uma meta de desenvolvimento do _Bring to Me_. Essa abordagem
+* O emprego do padrão MVC (_Model, View_ e _Controller_) é uma meta de desenvolvimento do _Bring to Me_. Essa abordagem
 prevê a produção do software frente a três camadas que possuem comunicação pré definida. Utilizando o MVC, há uma garantia de que o código seja melhor modularizado, o que torna o desenvolvimento mais fácil e organizado, evitando possíveis _overheadas_.
 
 -----------
