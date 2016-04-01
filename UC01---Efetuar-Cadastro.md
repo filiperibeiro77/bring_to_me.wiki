@@ -1,4 +1,4 @@
-# **Especificação de caso de Uso - Cadastrar Usuário**
+# **Especificação de caso de Uso - Efetuar Cadastro**
 
 ##  ***Bring to Me***
    
@@ -9,7 +9,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 31/03/2016| 1.0 |Elaboração do documento |Ruan Donato
 
-#### 1. Caso de Uso: UC01 - Cadastrar Usuário
+#### 1. Caso de Uso: UC01 - Efetuar Cadastro
 
 ##### 1.2 Breve Descrição
 
