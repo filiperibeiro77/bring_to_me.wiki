@@ -21,7 +21,11 @@ Viajantes
 
 Compradores
 
-#### 3. Fluxo de Eventos
+#### 3. Pré-Condições
+
+O usuário deve estar cadastrado no sistema
+
+#### 4. Fluxo de Eventos
 
 ##### 3.1 Fluxo Básico
 
@@ -61,13 +65,13 @@ Esse fluxo de exceção pode ser chamado pelo passo 3 do fluxo básico.
 
 1. Os dados dos usuários foram devidamente atualizados
 
-##### 6.  MENSAGENS
+###### 5. MENSAGENS
 
 1. [ME01] – “Dados preenchidos incorretamente”. 
 
 2. [ME02] – “Usuário cadastrado com sucesso”.
 
-##### 7. REGRAS DE NEGÓCIO
+###### 6. REGRAS DE NEGÓCIO
 
 Atributo|Formato|Obrigatoriedade
 ----|---------|------------------------------------------------------
