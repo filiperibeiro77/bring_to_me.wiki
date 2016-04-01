@@ -47,8 +47,6 @@ Os recurso utilizados estão descritos no [Plano de Desenvolvimento de Software]
 
 [UC05- Efetuar Login](https://github.com/filiperibeiro77/bring_to_me/wiki/UC05-Realizar-Login)
 
-[UC06- Efetuar Logout]()
-
 
 ### 5. Critérios de Avaliação
 
