@@ -29,9 +29,9 @@ Compradores
 
 ii. Cadastrar-se.
  
-2. O sistema solicita os campos necessários para preenchimento. #######[RN01]
-3. O usuário preenche os campos e solicita a confirmação do cadastro. #######[RN01]#######[ME01]
-4. O sistema realiza a validação dos dado preenchidos. #######[FE01]#######[RN01]
+2. O sistema solicita os campos necessários para preenchimento. ####### [RN01]
+3. O usuário preenche os campos e solicita a confirmação do cadastro. ####### [RN01] ####### [ME01]
+4. O sistema realiza a validação dos dado preenchidos. ####### [FE01] ####### [RN01]
 5. O sistema gera uma senha e um login para o usuário. 
 6. O sistema registra o cadastro o cadastro do usuário, apresentando uma mensagem de confirmação de cadastro. #######[ME02]
 7. O caso de uso é encerrado.
