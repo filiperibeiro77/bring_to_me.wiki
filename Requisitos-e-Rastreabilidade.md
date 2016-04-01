@@ -33,4 +33,4 @@ Casos de Uso
   * P1.N2.C3.UC6 - Filtrar produtos;
   * P1.N3.C4.UC7 - Gerenciar compras;
 
-![Bring to me](https://uploaddeimagens.com.br/imagens/rastreabilidade-png)
+![Bring to me](https://lh3.googleusercontent.com/--OJIXNiZ6dc/Vv7VLlJAT8I/AAAAAAAAANs/4baQznpH-EUxl3ALIrPKY20mh0eX_BW1g/h120/rastreabilidade.PNG)
