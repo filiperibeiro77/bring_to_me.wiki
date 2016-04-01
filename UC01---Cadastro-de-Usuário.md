@@ -13,7 +13,7 @@ Data|Versão|Descrição|Autor
 
 ##### 1.2 Breve Descrição
 
-Este caso de uso irá permitir que o usuário do sistema crie seu perfil no sistema.
+Este caso de uso irá permitir que o usuário crie seu perfil no sistema.
 
 ##### 2. Atores 
 
