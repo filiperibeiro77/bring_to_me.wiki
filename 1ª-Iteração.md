@@ -11,7 +11,7 @@
 
 [Diagrama de Casos de Uso](https://github.com/filiperibeiro77/bring_to_me/wiki/Diagrama-de-Caso-de-uso1)
 
-[Casos de Teste]()
+[Casos de Teste](https://github.com/filiperibeiro77/bring_to_me/wiki/Documento-de-casos-de-teste)
 
 [Modelo(Entidade-Relacionamento) Banco de Dados]()
 
