@@ -15,7 +15,7 @@ Data|Versão|Descrição|Autor
 
 Este caso de uso irá permitir que o usuário do sistema altere seu próprio perfil.
 
-##### 2. Atores 
+#### 2. Atores 
 
 Viajantes 
 
@@ -61,17 +61,17 @@ Esse fluxo de exceção pode ser chamado pelo passo 3 do fluxo básico.
 
 3. O caso de uso retorna ao fluxo de origem.
 
-##### 5. Pós-Condições
+#### 5. Pós-Condições
 
 1. Os dados dos usuários foram devidamente atualizados
 
-###### 6. MENSAGENS
+#### 6. MENSAGENS
 
 1. [ME01] – “Dados preenchidos incorretamente”. 
 
 2. [ME02] – “Usuário cadastrado com sucesso”.
 
-###### 7. REGRAS DE NEGÓCIO
+#### 7. REGRAS DE NEGÓCIO
 
 Atributo|Formato|Obrigatoriedade
 ----|---------|------------------------------------------------------
