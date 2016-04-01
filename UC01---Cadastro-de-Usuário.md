@@ -30,10 +30,15 @@ Compradores
 ii. Cadastrar-se.
  
 2. O sistema solicita os campos necessários para preenchimento.[RN01]
+
 3. O usuário preenche os campos e solicita a confirmação do cadastro.[RN01][ME01]
+
 4. O sistema realiza a validação dos dado preenchidos.[FE01][RN01]
+
 5. O sistema gera uma senha e um login para o usuário. 
+
 6. O sistema registra o cadastro o cadastro do usuário, apresentando uma mensagem de confirmação de cadastro.[ME02]
+
 7. O caso de uso é encerrado.
 
 
@@ -54,12 +59,17 @@ Esse fluxo de exceção pode ser chamado pelo passo 3 do fluxo básico.
 3. O caso de uso retorna ao fluxo de origem.
 
 #### 4. Pré-Condições
+
 Não existem pré-condições.
+
 #### 5. Pós-Condições
+
 1. Os dados do usuários estarem devidamente guardados no sistema.
 
 #### 6.  MENSAGENS
+
 1. [ME01] – “Dados preenchidos incorretamente”. 
+
 2. [ME02] – “Usuário cadastrado com sucesso”.
 
 #### 7. REGRAS DE NEGÓCIO
