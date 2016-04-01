@@ -153,5 +153,4 @@ A Gerência de configuração do projeto pode ser vista no [Plano de Gerenciamen
 * Versão do Ruby: 2.3.0
 * Versão do Rails: 4.2.6
 * Teste: Rspec e Cucumber
-* Banco de Dados: Sqclite 3
-* Análise estática: Code Climate
+* Banco de Dados: Sqlite 3
