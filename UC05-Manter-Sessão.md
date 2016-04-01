@@ -7,8 +7,7 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-31/03/2016| 1.0 |Criação da Estruturação |Filipe Ribeiro
-01/04/2016| 1.1 |Adicionando Fluxos |Filipe Ribeiro
+01/04/2016| 1.0 |Elaborando Documento |Filipe Ribeiro
 
 #### 1. Caso de Uso: UC05 - Manter Sessão
 
