@@ -13,20 +13,34 @@ Data|Versão|Descrição|Autor
 
 ##### 1.2 Breve Descrição
 
-##### 1.3 Nível
+#### 2. Atores 
 
-##### 1.4 Ator Principal
+#### 3. Fluxo de Eventos
 
-#### 2. Pré-Condições
+##### 3.1 Fluxo Básico
 
-#### 3. Pós-Condições
+##### 3.2 Fluxos Alternativos
 
-#### 4. Fluxo de Eventos
+##### 3.3 Fluxo de Exceção
 
-##### 4.1 Fluxo Básico
+###### 1. [FE01] -  
 
-##### 4.2 Fluxos Alternativos
+#### 4. Pré-Condições
 
-##### 4.3 Fluxo de Exceção
+Não existem pré-condições.
 
+#### 5. Pós-Condições
 
+#### 6.  MENSAGENS
+
+1. [ME01] – 
+
+#### 7. REGRAS DE NEGÓCIO
+
+Atributo|Formato|Obrigatoriedade
+----|---------|------------------------------------------------------
+||
+||
+||
+||
+||
