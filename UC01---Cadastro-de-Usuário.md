@@ -25,7 +25,9 @@ Compradores
 ##### 3.1 Fluxo Básico
 
 1. O sistema apresenta a seguinte opção:
-ii. Cadastrar-se. 
+
+ii. Cadastrar-se.
+ 
 2. O sistema solicita os campos necessários para preenchimento. [RN01]
 3. O usuário preenche os campos e solicita a confirmação do cadastro. [RN01][ME01]
 4. O sistema realiza a validação dos dado preenchidos. [FE01][RN01]
@@ -41,9 +43,13 @@ Não há fluxos alternativos.
 ##### 3.3 Fluxo de Exceção
 
 ## 1. [FE01] - Campos preenchidos incorretamente. 
+
 Esse fluxo de exceção pode ser chamado pelo passo 3 do fluxo básico.
-1. O sistema encontra algum erro no formato dos dados. [RN01] 
+
+1. O sistema encontra algum erro no formato dos dados. [RN01]
+ 
 2. O sistema apresenta uma mensagem de erro informando o campo incorreto. [ME01]
+
 3. O caso de uso retorna ao fluxo de origem.
 
 #### 4. Pré-Condições
