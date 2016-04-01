@@ -42,7 +42,7 @@ Não há fluxos alternativos.
 
 ##### 3.3 Fluxo de Exceção
 
-## 1. [FE01] - Campos preenchidos incorretamente. 
+###### 1. [FE01] - Campos preenchidos incorretamente. 
 
 Esse fluxo de exceção pode ser chamado pelo passo 3 do fluxo básico.
 
