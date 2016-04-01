@@ -1,22 +1,23 @@
 ##  ***B2M***
    
-### **Versão 1.0**
+### **Versão 1.1**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 28/03/2016|1.0|Criação do documento|Leandro Alves
+31/03/2016|1.1|Requisitos de ambiente desenvolvimento|Victor Henrique
+01/04/2016|1.2|Atualização das datas de entrega|Leandro Alves
 
 #### 1.                  Introdução
-Esse documento apresenta uma visão geral acerca do projeto de desenvolvimento do B2M.
+Esse documento apresenta uma visão geral sobre o desenvolvimento do projeto B2M (Bring to me).
 
 ##### 1.1               Finalidade
-A finalidade deste documento é definir o projeto em alguns aspectos comuns em projetos de desenvolvimento, para que todos os interessados tenham conhecimento desses aspectos em uma visão unificada.
+A finalidade deste plano de desenvolvimento de software é definir conceitos e estratégias importantes de o desenvolvimento do projeto, afim de entregar de forma satisfatória os produtos de software aos stakeholders.
 
 ##### 1.2               Escopo
-Para este plano foram considerados os seguintes aspectos:
+Para elaboração deste plano, foi considerado o seguinte material de entrada:
 * Processo de desenvolvimento utilizado: Processo Unificado Ágil (AUP);
-* Definições gerais de projeto;
 * Visão do Sistema. 
 
 
@@ -26,7 +27,7 @@ Para este plano foram considerados os seguintes aspectos:
 
 [Agile modeler](http://www.ambysoft.com/unifiedprocess/aup11/html/roles.html): Papel do AUP responsável por elaborar modelos.
 
-Para outras definições: Consultar [Glossário](Glossário).
+Para outras definições, vide [Glossário](Glossário).
 
 ##### 1.4               Referências
 
@@ -56,21 +57,21 @@ Como entregáveis do projeto estão os seguintes artefatos:
 * Diagrama de Classes;
 
 ##### 2.4               Evolução do Plano de Desenvolvimento de Software
-Esse plano será revisado e refinado, quando necessário, ao final de cada iteração.
+Ao final de cada iteração, este plano será revisado e refinado, caso necessário.
 
 #### 3.                  Organização do Projeto
 ##### 3.1               Estrutura Organizacional
-A equipe de trabalho do projeto é estruturada de modo a permitir que todos do grupo trabalhem igualmente. Assim foi definido que a cada iteração terá uma dupla de gerentes que ficará responsável por planejar, acompanhar e verificar a iteração. Essa estrutura pode ser vista na imagem seguinte.
+A organização do time se baseia em alocar cada integrante em sua área de melhor competência, porém de forma que o conhecimento circule e a execução dos processos não fique viciada. Dessa forma, todos assumirão todos os papéis de forma igual, ao longo do projeto, sendo alocado de acordo com a necessidade da iteração.
 
 
 ##### 3.2               Papéis e Responsabilidades
 Pessoa|Papéis no AUP
 ------------ | -------------|
-Filipe Ribeiro|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e Testador
-Leandro Alves|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e Testador
-Ruan Donato|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e Testador
-Victor Henrique|Agile Modeler, Gerente de Configuração, Escritor técnico, Desenvolvedor e Testador
-Milene Serrano|Interessada
+Filipe Ribeiro|Analista de sistemas, Testador, Desenvolvedor, Gerente de projeto
+Leandro Alves|Analista de sistemas, Testador, Desenvolvedor, Gerente de projeto
+Ruan Donato|Analista de sistemas, Testador, Desenvolvedor, Gerente de projeto
+Victor Henrique|Analista de sistemas, Testador, Desenvolvedor, Gerente de projeto
+Milene Serrano|Stakeholder
 
 #### 4.                  Processo de Gerenciamento
 Nessa seção estão descritos alguns tópicos em relação ao projeto, como estimativas do projeto, plano de fases, releases, marcos e iterações e também os recursos utilizados.	
@@ -81,18 +82,18 @@ Data inicial:|07/03
 Data final:| 06/07
 
 #### 4.2               Plano do Projeto
-O projeto está dividido em quatro fases de acordo com o processo utilizado,cada faze contem iterações quinzenais. As fases são: Concepção, Elaboração, Construção e Transição. Também foram determinadas Releases  e alguns marcos de verificação por parte de uma das interessadas no projeto.
+O projeto está dividido em quatro fases, de acordo com o processo utilizado, cada fase contem iterações quinzenais. As fases são: Concepção, Elaboração, Construção e Transição. Também foram determinadas Releases e alguns marcos de verificação por parte de uma das interessadas no projeto.
 
 ##### 4.2.1          Plano de Fase
 Iteração|Casos de Uso|Objetivos|Data de início|Data de Fim
 -------|---------------|------------------------------------------------------------------------------------------|---------|----------
-1|UC01 UC02 UC03 UC04|Produzir os artefatos da fase de Concepção e iniciar alguns artefatos da fase de Elaboração e Produzir incremento de software| 04/04
+1|UC01 UC02 UC03|Produzir os artefatos da fase de Concepção e iniciar alguns artefatos da fase de Elaboração e Produzir incremento de software| 04/04
 
 ##### 4.2.2     Releases     
 
 Release|Características|Data
 -------|---------------|----
-1| entrega | data
+1| Cadastrar usuário, Alterara Usuário, Fazer login | 04/04
 2| entrega | data
 
 
@@ -101,18 +102,12 @@ Marcos de verificação do projeto por parte da interessada Milene Serrano:
 		
 Descrição|Data
 ---------|-----
-Marco 1| data
-Marco 2| data
-Marco 3| data
+Marco 1| 04/04
+Marco 2| 06/05
+Marco 3| 30/05
 Entrega final| data
 	
 ##### 4.2.5          Recursos do Projeto
- Os recursos humanos do projeto consistem em uma equipe é formada por quatro integrantes:
-
-*  Leandro Alves
-*  Filipe Ribeiro
-*  Victor Henrique
-*  Ruan Donato
 
 Os recursos físicos serão os computadores pessoais  de cada membro da equipe.
 
@@ -121,7 +116,7 @@ Nessa seção estão descritos os aspectos a serem monitorados e controlados no 
 
 **Gerenciamento de Requisitos:**
 
-O gerenciamento de requisitos será realizado através do sistema de issues do GitHub, sua utilização está melhor explicada na gerência de configuração.
+O gerenciamento de requisitos será realizado utilizando a ferramenta Basecamp 3.0.
 
 **Controle de Programação:** 
 
@@ -134,13 +129,10 @@ O controle do desenvolvimento também será realizado através da gerência de c
 A qualidade do código será controlada por meio de análise estática de código, com a coleta das seguintes métricas:
 
 * Cobertura de código
-* Flog
-* Flay
-* Reek
-* Roodi
-* Saikuro
+* Code Climate
+* MetricFu (Flog, Flay, Reek, Roodi, Saikuro)
 
-O controle de qualidade do código também será feito através da cobertura de código, considerando um nível mínimo aceitável de 80%. Também serão realizados testes funcionais pelo cliente para validação de cada incremento.
+O controle de qualidade do código também será feito por meio da cobertura de código, considerando um nível mínimo aceitável de 80%.
 
 *OBS.:* No final de uma iteração, caso seja detectado um nível de cobertura de código abaixo do nível mínimo definido e caso não seja possível alcançar o nível mínimo na iteração corrente, os respectivos testes poderão ser acrescentados no planejamento da iteração seguinte como débito técnico de teste, devidamente endereçados.
 
