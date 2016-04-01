@@ -19,6 +19,7 @@ O _Bring to Me_ possui uma proposta de arquitetura desenvolvida em três camadas
 
 Na imagem abaixo pode ser vista a estrutura de comunicação estabelecida entre as camadas.
 COLOCAR IMAGEM EXEMPLO MVC
+
 -----------
 #### 3. Metas e Restrições de Arquitetura
 O produto possui algumas restrições referentes a arquitetura, restrições essas criadas pela equipe de desenvolvimento de forma que melhor atenda as necessidades tanto da aplicação como da equipe. As restrições são:
