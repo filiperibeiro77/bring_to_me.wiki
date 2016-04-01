@@ -9,7 +9,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 31/03/2016| 1.0 |Criação da Estruturação |Filipe Ribeiro
 
-#### 1. Caso de Uso: UC05 - Realizar Login
+#### 1. Caso de Uso: UC05 - Manter Sessão
 
 ##### 1.2 Breve Descrição
 
