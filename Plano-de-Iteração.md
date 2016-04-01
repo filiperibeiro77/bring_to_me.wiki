@@ -39,7 +39,7 @@ Os recurso utilizados estão descritos no [Plano de Desenvolvimento de Software]
 
 [UC01- Efetuar Cadastro](https://github.com/filiperibeiro77/bring_to_me/wiki/UC01---Efetuar-Cadastro)
 
-[UC02- Alterar Perfil](https://github.com/filiperibeiro77/bring_to_me/wiki/UC02---Alterar-Usu%C3%A1rio)
+[UC02- Alterar Perfil](https://github.com/filiperibeiro77/bring_to_me/wiki/UC02---Alterar-Perfil)
 
 [UC03- Consultar Usuário]()
 
