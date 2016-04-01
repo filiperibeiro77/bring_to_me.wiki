@@ -21,9 +21,9 @@ Viajantes
 
 Compradores
 
-#### 4. Fluxo de Eventos
+#### 3. Fluxo de Eventos
 
-##### 4.1 Fluxo Básico
+##### 3.1 Fluxo Básico
 
 1. O sistema apresenta a seguinte opção:
 
@@ -41,11 +41,11 @@ ii. Alterar cadastro.
 
 7. O caso de uso é encerrado.
 
-##### 4.2 Fluxos Alternativos
+##### 3.2 Fluxos Alternativos
 
 Não há fluxos alternativos.
 
-##### 4.3 Fluxo de Exceção
+##### 3.3 Fluxo de Exceção
 
 ###### 1. [FE01] - Campos preenchidos incorretamente. 
 
@@ -57,17 +57,17 @@ Esse fluxo de exceção pode ser chamado pelo passo 3 do fluxo básico.
 
 3. O caso de uso retorna ao fluxo de origem.
 
-#### 5. Pós-Condições
+##### 4. Pós-Condições
 
 1. Os dados dos usuários foram devidamente atualizados
 
-#### 6.  MENSAGENS
+##### 6.  MENSAGENS
 
 1. [ME01] – “Dados preenchidos incorretamente”. 
 
 2. [ME02] – “Usuário cadastrado com sucesso”.
 
-#### 7. REGRAS DE NEGÓCIO
+##### 7. REGRAS DE NEGÓCIO
 
 Atributo|Formato|Obrigatoriedade
 ----|---------|------------------------------------------------------
