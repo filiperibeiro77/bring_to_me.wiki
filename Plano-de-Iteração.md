@@ -45,8 +45,7 @@ Os recurso utilizados estão descritos no [Plano de Desenvolvimento de Software]
 
 [UC04- Excluir Usuário]()
 
-[UC05- Efetuar Login](https://github.com/filiperibeiro77/bring_to_me/wiki/UC05-Realizar-Login)
-
+[UC05- Manter Sessão](https://github.com/filiperibeiro77/bring_to_me/wiki/UC05-Manter-Sess%C3%A3o)
 
 ### 5. Critérios de Avaliação
 
