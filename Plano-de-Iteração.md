@@ -33,7 +33,8 @@ Este documento tem como objetivo levantar o cronograma das atividades a serem ex
 ![](http://i.imgur.com/ur5tbCb.png)
 
 ### 3. Recursos
-..
+Os recurso utilizados estão descritos no [Plano de Desenvolvimento de Software](https://github.com/filiperibeiro77/bring_to_me/wiki/Plano-de-Desenvolvimento-de-Software#425----------recursos-do-projeto).
+
 ### 4.Casos de Uso
 
 [UC01- Cadastrar Usuário]()
@@ -51,4 +52,4 @@ Este documento tem como objetivo levantar o cronograma das atividades a serem ex
 
 ### 5. Critérios de Avaliação
 
-..
+Todos os casos de uso implantados, devem estar devidamente testados , com uma cobertura de teste de no mínimo 85%. A aplicação deve possuir também nota superior a 3 no Code Climate e testes funcionais deverão ser realizados para validação das funcionalidades implementadas.
