@@ -147,3 +147,37 @@
       **Poś-condições:** O sistema exibirá uma mensagem indicando que não foi possível alterar a senha.
 
       **Dado requeridos:** Senha e Confirmação de senha.
+
+* ##[UC03- Consultar Usuário]()
+
+ * #### CT15 - Consultar Usuário
+
+      **Descrição:** Este caso de teste tem por objetivo testar se o sistema está pesquisando corretamente o usuário selecionado pelo nome.
+
+      **Pré-condições:** Preencher o campo de consulta e confirmar a consulta.
+
+      **Poś-condições:** O sistema deve exibir uma pesquisa com os resultados encontrados
+
+      **Dado requeridos:** Campo de Consulta
+
+ * #### CT16 - Consultar Usuário com o campo de consulta em branco
+
+      **Descrição:** Este caso de teste tem por objetivo testar se o sistema está pesquisando corretamente os usuários quando o campo de consulta está em branco.
+
+      **Pré-condições:** Deixar o campo de consulta em branco e confirmar a consulta.
+
+      **Poś-condições:** O sistema deve exibir todos os usuários cadastrados
+
+      **Dado requeridos:** Campo de Consulta
+
+* ##[UC04- Excluir Perfil]()
+
+ * #### CT17 - Excluir Perfil
+
+      **Descrição:** Este caso de teste tem por objetivo testar se o sistema está excluindo o perfil da base de dados.
+
+      **Pré-condições:** Selecionar a opção excluir perfil e confirmar a ação.
+
+      **Poś-condições:** O sistema deve exibir uma mensagem que o sistema foi excluído com sucesso.
+
+      **Dado requeridos:** Nenhum
