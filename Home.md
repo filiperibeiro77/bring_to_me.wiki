@@ -25,7 +25,4 @@ Victor Fernandes|[@victorhmf](https://github.com/victorhmf)
 * [[Plano de Iteração]]
 * [[Política de Utilização do Git]]
 * [[Requisitos e Rastreabilidade]]
-* [[UC01 Efetuar Cadastro]]
-* [[UC02 Alterar Perfil]]
-* [[UC05 Manter Sessão]]
 
