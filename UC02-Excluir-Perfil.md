@@ -55,7 +55,7 @@ Não há fluxos alternativos.
 
 ##### 4.3 Fluxo de Exceção
 
-###### 1. [FE01] - Campos preenchidos incorretamente. 
+###### 1. [FE01] - Usuário seleciona a opção "não". 
 
 Esse fluxo de exceção pode ser chamado pelo passo 4 do fluxo básico.
 
