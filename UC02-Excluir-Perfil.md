@@ -1,5 +1,3 @@
-# **Especificação de caso de Uso - Alterar Perfil**
-   
 #### **Versão 1.0**
 
 ### Histórico da Revisão
