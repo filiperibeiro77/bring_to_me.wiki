@@ -1,5 +1,7 @@
 # Bring to me
 
+![Marca B2M](http://i.imgur.com/YClGEqR.png?1)
+
 [Documento de Visão](https://github.com/filiperibeiro77/bring_to_me/wiki/Documento-de-vis%C3%A3o)
 
 [Plano de Desenvolvimento de Software](https://github.com/filiperibeiro77/bring_to_me/wiki/Plano-de-Desenvolvimento-de-Software)
