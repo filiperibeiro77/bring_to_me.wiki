@@ -1,4 +1,4 @@
-* ##[UC01- Efetuar Cadastro]()
+* ##[UC01- Efetuar Cadastro](https://github.com/filiperibeiro77/bring_to_me/wiki/UC01---Efetuar-Cadastro)
 
    * #### CT01 - Cadastrar usuário com todos os dados preenchidos corretamente
 
@@ -85,3 +85,65 @@
       **Poś-condições:** O sistema exibirá uma mensagem indicando que não foi possível efetuar o cadastro pois o campo "Confirmação da senha" está diferente do campo "Senha"
 
       **Dado requeridos:** Nome, telefone, endereço, email, senha e confirmação de senha.
+
+* ##[UC02- Alterar Perfil](https://github.com/filiperibeiro77/bring_to_me/wiki/UC02---Alterar-Perfil)
+
+ * #### CT09 - Alterar nome do usuário
+
+      **Descrição:** Este caso de teste tem por objetivo testar se o sistema está permitindo a alteração do campo "Nome"
+
+      **Pré-condições:** Selecionar a opção editar perfil.
+
+      **Poś-condições:** O sistema exibirá uma mensagem indicando que o perfil foi alterado com sucesso.
+
+      **Dado requeridos:** Nome.
+
+ * #### CT10 - Alterar email do usuário
+
+      **Descrição:** Este caso de teste tem por objetivo testar se o sistema está permitindo a alteração do campo "email".
+
+      **Pré-condições:** Selecionar a opção editar perfil.
+
+      **Poś-condições:** O sistema exibirá uma mensagem indicando que o perfil foi alterado com sucesso.
+
+      **Dado requeridos:** email.
+
+ * #### CT11 - Alterar telefone do usuário
+
+      **Descrição:** Este caso de teste tem por objetivo testar se o sistema está permitindo a alteração do campo "Telefone".
+
+      **Pré-condições:** Selecionar a opção editar perfil.
+
+      **Poś-condições:** O sistema exibirá uma mensagem indicando que o perfil foi alterado com sucesso.
+
+      **Dado requeridos:** Telefone.
+
+ * #### CT12 - Alterar endereço do usuário
+
+      **Descrição:** Este caso de teste tem por objetivo testar se o sistema está permitindo a alteração do campo "Endereço".
+
+      **Pré-condições:** Selecionar a opção editar perfil.
+
+      **Poś-condições:** O sistema exibirá uma mensagem indicando que o perfil foi alterado com sucesso.
+
+      **Dado requeridos:** Endereço.
+
+ * #### CT13 - Alterar senha do usuário preenchendo os campos "senha" e "confirmação de senha" corretamente
+
+      **Descrição:** Este caso de teste tem por objetivo testar se o sistema está permitindo a alteração do campo "Senhha",  quando o campo "Confirmação de Senha" foi preenchido corretamente.
+
+      **Pré-condições:** Selecionar a opção editar perfil e preencher os campos "senha" e "confirmação de senha" igualmente.
+
+      **Poś-condições:** O sistema exibirá uma mensagem indicando que a senha foi alterado com sucesso.
+
+      **Dado requeridos:** Senha e Confirmação de senha.
+
+ * #### CT014 - Alterar senha do usuário preenchendo os campos "senha" e "confirmação de senha" incorretamente.
+
+      **Descrição:** Este caso de teste tem por objetivo testar se o sistema está permitindo a alteração do campo "Senha" , quando o campo "Confirmação de Senha" foi preenchido incorretamente.
+
+      **Pré-condições:** Selecionar a opção editar perfil e preencher os campos "senha" e "confirmação de senha" com valores diferentes
+
+      **Poś-condições:** O sistema exibirá uma mensagem indicando que não foi possível alterar a senha.
+
+      **Dado requeridos:** Senha e Confirmação de senha.
