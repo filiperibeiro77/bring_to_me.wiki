@@ -24,7 +24,6 @@ Victor Fernandes|[@victorhmf](https://github.com/victorhmf)
 * [[Plano de Desenvolvimento de Software]]
 * [[Plano de Iteração]]
 * [[Política de Utilização do Git]]
-* [[Regras de Negócio]]
 * [[Requisitos e Rastreabilidade]]
 * [[UC01 Efetuar Cadastro]]
 * [[UC02 Alterar Perfil]]
