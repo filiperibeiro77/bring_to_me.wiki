@@ -27,7 +27,7 @@ O usuário deve estar cadastrado no sistema
 
 1. O sistema apresenta a seguinte opção:
 
-ii. Excluir cadastro.
+* Excluir cadastro.
  
 2. O usuário seleciona a opção de excluir cadastro.
 
@@ -35,9 +35,9 @@ ii. Excluir cadastro.
 
 4. O sistema exibe as seguintes opções:
 
-4.1. Sim
+* Sim
 
-4.2. Não [FE01]
+* Não [FE01]
 
 5. O usuário seleciona a opção "sim".
 
