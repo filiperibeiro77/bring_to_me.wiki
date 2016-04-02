@@ -1,24 +1,28 @@
-# Bring to me
-
 ![Marca B2M](http://i.imgur.com/YClGEqR.png?1)
 
-[Documento de Visão](https://github.com/filiperibeiro77/bring_to_me/wiki/Documento-de-vis%C3%A3o)
+O **bring to me** é uma aplicação web que permite a interação entre pessoas que viajam para o exterior com pessoas que desejam algum produto existente na cidade destino do viajante.
 
-[Plano de Desenvolvimento de Software](https://github.com/filiperibeiro77/bring_to_me/wiki/Plano-de-Desenvolvimento-de-Software)
 
-[Requisitos e Rastreabilidade](https://github.com/filiperibeiro77/bring_to_me/wiki/Requisitos-e-Rastreabilidade)
 
-[Glossário](https://github.com/filiperibeiro77/bring_to_me/wiki/Gloss%C3%A1rio)
+# Documentação
+## Iteração 1
+* [Documento de Visão](https://github.com/filiperibeiro77/bring_to_me/wiki/Documento-de-vis%C3%A3o)
 
-[Regras de Negócio](https://github.com/filiperibeiro77/bring_to_me/wiki/Regras-de-Neg%C3%B3cio)
+* [Plano de Desenvolvimento de Software](https://github.com/filiperibeiro77/bring_to_me/wiki/Plano-de-Desenvolvimento-de-Software)
 
-[Diagrama de Atores](https://github.com/filiperibeiro77/bring_to_me/wiki/Diagrama-de-Atores)
+* [Requisitos e Rastreabilidade](https://github.com/filiperibeiro77/bring_to_me/wiki/Requisitos-e-Rastreabilidade)
 
-[Documento de Arquitetura](https://github.com/filiperibeiro77/bring_to_me/wiki/Documento-de-Arquitetura)
+* [Glossário](https://github.com/filiperibeiro77/bring_to_me/wiki/Gloss%C3%A1rio)
 
-[Folha de Estilo](https://github.com/filiperibeiro77/bring_to_me/wiki/Folha-de-Estilo)
+* [Regras de Negócio](https://github.com/filiperibeiro77/bring_to_me/wiki/Regras-de-Neg%C3%B3cio)
 
-[Política de Utilização do git](https://github.com/filiperibeiro77/bring_to_me/wiki/Pol%C3%ADtica-de-Utiliza%C3%A7%C3%A3o-do-Git)
+* [Diagrama de Atores](https://github.com/filiperibeiro77/bring_to_me/wiki/Diagrama-de-Atores)
+
+* [Documento de Arquitetura](https://github.com/filiperibeiro77/bring_to_me/wiki/Documento-de-Arquitetura)
+
+* [Folha de Estilo](https://github.com/filiperibeiro77/bring_to_me/wiki/Folha-de-Estilo)
+
+* [Política de Utilização do git](https://github.com/filiperibeiro77/bring_to_me/wiki/Pol%C3%ADtica-de-Utiliza%C3%A7%C3%A3o-do-Git)
 
 ### Equipe do Projeto
 
