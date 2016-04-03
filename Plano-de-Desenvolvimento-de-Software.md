@@ -8,12 +8,13 @@ Data|Versão|Descrição|Autor
 28/03/2016|1.0|Criação do documento|Leandro Alves
 31/03/2016|1.1|Requisitos de ambiente desenvolvimento|Victor Henrique
 01/04/2016|1.2|Atualização das datas de entrega|Leandro Alves
+03/04/2016|1.3|Refinamento do documento
 
 #### 1.                  Introdução
 Esse documento apresenta uma visão geral sobre o desenvolvimento do projeto B2M (Bring to me).
 
 ##### 1.1               Finalidade
-A finalidade deste plano de desenvolvimento de software é definir conceitos e estratégias importantes de o desenvolvimento do projeto, afim de entregar de forma satisfatória os produtos de software aos stakeholders.
+A finalidade deste plano de desenvolvimento de software é definir conceitos e estratégias importantes do desenvolvimento do projeto, afim de entregar de forma satisfatória os produtos de software aos stakeholders.
 
 ##### 1.2               Escopo
 Para elaboração deste plano, foi considerado o seguinte material de entrada:
@@ -30,6 +31,7 @@ Para elaboração deste plano, foi considerado o seguinte material de entrada:
 Para outras definições, vide [Glossário](Glossário).
 
 ##### 1.4               Referências
+[Documento de Visão](https://github.com/filiperibeiro77/bring_to_me/wiki/Documento-de-vis%C3%A3o)
 
 ##### 1.5               Visão Geral
 Os aspectos, presentes nesse documento, definidos para o projeto são:
@@ -76,10 +78,10 @@ Milene Serrano|Stakeholder
 #### 4.                  Processo de Gerenciamento
 Nessa seção estão descritos alguns tópicos em relação ao projeto, como estimativas do projeto, plano de fases, releases, marcos e iterações e também os recursos utilizados.	
 ##### 4.1               Estimativas do Projeto
-Prazo|90 dias
+Prazo|94 dias
 -------|---------------|----
-Data inicial:|07/03
-Data final:| 06/07
+Data inicial:|21/03
+Data final:| 24/06
 
 #### 4.2               Plano do Projeto
 O projeto está dividido em quatro fases, de acordo com o processo utilizado, cada fase contem iterações quinzenais. As fases são: Concepção, Elaboração, Construção e Transição. Também foram determinadas Releases e alguns marcos de verificação por parte de uma das interessadas no projeto.
@@ -87,14 +89,14 @@ O projeto está dividido em quatro fases, de acordo com o processo utilizado, ca
 ##### 4.2.1          Plano de Fase
 Iteração|Casos de Uso|Objetivos|Data de início|Data de Fim
 -------|---------------|------------------------------------------------------------------------------------------|---------|----------
-1|UC01 UC02 UC03|Produzir os artefatos da fase de Concepção e iniciar alguns artefatos da fase de Elaboração e Produzir incremento de software| 04/04
+1|UC01 UC02 UC03 UC04 UC05|Produzir os artefatos da fase de Concepção e iniciar alguns artefatos da fase de Elaboração e Produzir incremento de software| 21/03| 04/04
 
 ##### 4.2.2     Releases     
 
 Release|Características|Data
 -------|---------------|----
-1| Cadastrar usuário, Alterara Usuário, Fazer login | 04/04
-2| entrega | data
+1| Gerenciamento de usuários, Gerenciamento de produtos, Gerenciamento de compras | 30/05
+2| Gerenciamento de Relacionamentos | 24/06
 
 
 ##### 4.2.4          Programação do Projeto
@@ -105,7 +107,7 @@ Descrição|Data
 Marco 1| 04/04
 Marco 2| 06/05
 Marco 3| 30/05
-Entrega final| data
+Entrega final| 24/06
 	
 ##### 4.2.5          Recursos do Projeto
 
@@ -126,13 +128,22 @@ O controle do desenvolvimento também será realizado através da gerência de c
 
 **Controle de Qualidade:**
 
-A qualidade do código será controlada por meio de análise estática de código, com a coleta das seguintes métricas:
+A qualidade do código será controlada por meio de análise estática de código, utilizando as seguintes ferramentas:
 
-* Cobertura de código
-* Code Climate
-* MetricFu (Flog, Flay, Reek, Roodi, Saikuro)
+* **Rspec** - Exibe a cobertura de teste.
 
-O controle de qualidade do código também será feito por meio da cobertura de código, considerando um nível mínimo aceitável de 80%.
+* **Code Climate** - Mede a complexidade, a duplicação e a segurança do código.
+ 
+* **MetricFu Flog** - Gera um score baseado na complexidade do código
+
+* **MetricFu Flay** - Analisa duplicidade de código.
+
+* **MetricFu Reek** - Analisa estruturas no código que possivelmente irão dar problemas. 
+
+* **MetricFu Saikuro** - Mede a complexidade ciclomática do código.
+
+
+O controle de qualidade do código também será feito por meio da cobertura de código, considerando um nível mínimo aceitável de 85%.
 
 *OBS.:* No final de uma iteração, caso seja detectado um nível de cobertura de código abaixo do nível mínimo definido e caso não seja possível alcançar o nível mínimo na iteração corrente, os respectivos testes poderão ser acrescentados no planejamento da iteração seguinte como débito técnico de teste, devidamente endereçados.
 
@@ -146,7 +157,7 @@ Média|Médio|Mudança do escopo ao longo do desenvolvimento do projeto|Deixar u
 
 **Gerenciamento de Configuração:**
 
-A Gerência de configuração do projeto pode ser vista no [Plano de Gerenciamento da Configuração](Plano-de-Gerenciamento-da-Configuração).
+A Gerência de configuração do projeto pode ser vista no documento [Política de utilização do git.] (https://github.com/filiperibeiro77/bring_to_me/wiki/Pol%C3%ADtica-de-Utiliza%C3%A7%C3%A3o-do-Git)
 
 **Ambiente:**
 
