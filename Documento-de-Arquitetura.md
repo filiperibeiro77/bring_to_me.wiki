@@ -2,10 +2,12 @@
 Esse documento apresenta uma visão acerca da arquitetura de software que será empregada para que o desenvolvimento da aplicação _Bring to Me_ apresente resultados satisfatórios.
 
 ##### 1.1 Finalidade
+Este documento apresenta uma visão geral da Arquitetura do software a ser produzido de modo a estabelecer um padrão de projeto que possibilite os desenvolvedores do Bring to Me terem uma melhor noção da arquitetura a ser desenvolvida além de demonstrar ao grande público aspectos relevantes da aplicação.
 
 ##### 1.2 Escopo
 
 ##### 1.3 Visão Geral
+Nesse documento é apresentada a representação da arquitetura, suas metas e restrições. No fim do mesmo, há um comparativo das diferentes visões referentes a parte técnica (visão de casos de uso, a visão lógica e a visão de implementação)
 
 -----------
 #### 2. Representação da Arquitetura
@@ -50,20 +52,21 @@ prevê a produção do software frente a três camadas que possuem comunicação
 
 -----------
 #### 5. Visão de Casos de Uso
-
-##### 5.1 Realizações de Casos de Uso
-
------------
-#### 6. Visão de Implantação
-
------------
-#### 7. Visão de Implementação
-
-##### 7.1 Visão Geral
-
-##### 7.2 Camadas
+Os casos de uso que servem para dar uma melhor visão da arquitetura são:
+* [UC01 Efetuar Cadastro](https://github.com/filiperibeiro77/bring_to_me/wiki/UC01---Efetuar-Cadastro)
+* [UC02 Alterar Perfil](https://github.com/filiperibeiro77/bring_to_me/wiki/UC02---Alterar-Perfil)
+* [UC03-Consultar Perfil](https://github.com/filiperibeiro77/bring_to_me/wiki/UC03-Consultar-Perfil)
+* [UC04-Excluir Perfil](https://github.com/filiperibeiro77/bring_to_me/wiki/UC04-Excluir-Perfil)
+* [UC05-Manter Sessão](https://github.com/filiperibeiro77/bring_to_me/wiki/UC05-Manter-Sess%C3%A3o)
 
 -----------
-#### 8. Visão de Dados
+#### 6. Visão de Implementação
+
+##### 6.1 Visão Geral
+
+##### 6.2 Camadas
+
+-----------
+#### 7. Visão de Dados
 
 -----------
