@@ -35,20 +35,28 @@ prevê a produção do software frente a três camadas que possuem comunicação
 
 -----------
 #### 4. Visão Lógica
+A aplicação _Bring to Me_ terá como base a estrutura MVC, isso significa que o usuário só terá contato com a _view_. fará a ligação entre ele e o software. A partir dessa interação, o resultado da mesma servirá de insumo para que as controllers tomem conta dos devidos procedimentos, as chamadas ações lógicas que resultarão em alterações na camada _model_ que por sua vez, servirá para o retorno de informações.
 
 ##### 4.1 Visão Geral
+IMAGEM PACKS APP
 
 ##### 4.2 Pacotes no Ponto de Vista da Arquitetura
+IMAGEM PACK VIEW
 
 ###### 4.2.1 _Model_
+IMAGEM PACK MODEL
 
 ###### 4.2.2 _Controller_
+IMAGEM PACK CONTROLLER
 
 ###### 4.2.3 _View_
+IMAGEM PACK VIEW
 
 ###### 4.2.4 _Database_
+IMAGEM PACK DB
 
 ###### 4.2.5 _Test_
+IMAGEM PACK TEST
 
 -----------
 #### 5. Visão de Casos de Uso
@@ -58,13 +66,6 @@ Os casos de uso que servem para dar uma melhor visão da arquitetura são:
 * [UC03-Consultar Perfil](https://github.com/filiperibeiro77/bring_to_me/wiki/UC03-Consultar-Perfil)
 * [UC04-Excluir Perfil](https://github.com/filiperibeiro77/bring_to_me/wiki/UC04-Excluir-Perfil)
 * [UC05-Manter Sessão](https://github.com/filiperibeiro77/bring_to_me/wiki/UC05-Manter-Sess%C3%A3o)
-
------------
-#### 6. Visão de Implementação
-
-##### 6.1 Visão Geral
-
-##### 6.2 Camadas
 
 -----------
 #### 7. Visão de Dados
