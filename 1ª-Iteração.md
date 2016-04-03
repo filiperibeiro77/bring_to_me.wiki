@@ -7,7 +7,7 @@
 
 [[Modelo de Domínio]]
 
-[[Diagrama de Classes]]
+[Diagrama de Classes](https://github.com/filiperibeiro77/bring_to_me/wiki/Diagrama-de-Classes-1)
 
 [[Digrama de Sequência]]
 
