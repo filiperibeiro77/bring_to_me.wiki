@@ -5,14 +5,16 @@
 
 [Plano de iteração](https://github.com/filiperibeiro77/bring_to_me/wiki/Plano-de-Itera%C3%A7%C3%A3o)
 
-[Modelo de Domínio]()
+[[Modelo de Domínio]]
 
-[Diagrama de Classes]()
+[[Diagrama de Classes]]
+
+[[Digrama de Sequência]]
 
 [Diagrama de Casos de Uso](https://github.com/filiperibeiro77/bring_to_me/wiki/Diagrama-de-Caso-de-uso1)
 
 [Casos de Teste](https://github.com/filiperibeiro77/bring_to_me/wiki/Documento-de-casos-de-teste)
 
-[Modelo(Entidade-Relacionamento) Banco de Dados]()
+[[Modelo(Entidade-Relacionamento) Banco de Dados]]
 
 ## Avaliação dos Resultados
