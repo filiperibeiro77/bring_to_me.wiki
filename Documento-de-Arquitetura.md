@@ -40,7 +40,7 @@ A aplicação _Bring to Me_ terá como base a estrutura MVC, isso significa que 
 ##### 4.1 Visão Geral
 Como já foi citado, a estrutura utilizada MVC, sendo que na imagem abaixo é possível obter uma visão geral do projeto como um todo a partir de suas camadas. As três principais camadas stão dentro da pasta app são elas: _model, view_ e _controller_, que corresponde ao desenvolvimento e produção do software. Os outros pacotes são gerados a partir da forma de trabalho _default_ da plataforma Ruby on Rails, como a de teste. No pacote db o subpacote e arquivos de _migrate_ responsáveis por gerar as migrações da aplicação, ou seja, inserir as devidas colunas nas tabelas do banco de dados. No pacote _config_ têm-se o arquivo _route_ que fará os redirecionamentos, ou seja, gerenciar as rotas da aplicação como um todo, no que tange as urls. O pacote lib tem como função alocar as bibliotecas serão construídos conforme o desenvolvimento do projeto.
 
-![](http://postimg.org/image/ckv6qxf35/)
+![](http://i65.tinypic.com/32zstwz.png)
 
 ##### 4.2 Pacotes no Ponto de Vista da Arquitetura
 IMAGEM PACK VIEW
@@ -55,10 +55,12 @@ IMAGEM PACK CONTROLLER
 IMAGEM PACK VIEW
 
 ###### 4.2.4 _Database_
-IMAGEM PACK DB
+Este pacote têm como característica de subpacote mais importante o _migrate_, que como já dito, conterá os arquivos que promoverão as mudanças da aplicação no banco de dados.
+![](http://i64.tinypic.com/15f59xk.png)
 
 ###### 4.2.5 _Test_
-IMAGEM PACK TEST
+No pacote _test_, como o nome sugere, são alocados os arquivos de testes, organizados por subpacotes similares aos contidos na pasta app, porém sem um pacote para _views_. Os testes para _models_ são chamados unitários, já os testes das _controllers_ são chamados de testes funcionais.
+![](http://i68.tinypic.com/124tq9t.png)
 
 -----------
 #### 5. Visão de Casos de Uso
