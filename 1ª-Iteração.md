@@ -15,6 +15,6 @@
 
 [Casos de Teste](https://github.com/filiperibeiro77/bring_to_me/wiki/Documento-de-casos-de-teste)
 
-[[Modelo(Entidade-Relacionamento) Banco de Dados]]
+[Modelo de Banco de Dados](https://github.com/filiperibeiro77/bring_to_me/wiki/Modelo-de-Banco-de-Dados-1)
 
 ## Avaliação dos Resultados
