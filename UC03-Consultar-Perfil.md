@@ -5,7 +5,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|---------------------------------
 02/04/2016| 1.0 |Elaboração do documento |Leandro Alves
 
-#### 1. Caso de Uso: UC02 - Consultar Perfil
+#### 1. Caso de Uso: UC03 - Consultar Perfil
 
 ##### 1.2 Breve Descrição
 
