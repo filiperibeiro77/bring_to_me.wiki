@@ -1,4 +1,4 @@
-# **Especificação de caso de Uso - Manter Sessão**
+# **Especificação de caso de Uso - Excluir Perfil**
 
 ##  ***Bring to Me***
 
