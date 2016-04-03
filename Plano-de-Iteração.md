@@ -41,9 +41,9 @@ Os recurso utilizados estão descritos no [Plano de Desenvolvimento de Software]
 
 [UC02- Alterar Perfil](https://github.com/filiperibeiro77/bring_to_me/wiki/UC02---Alterar-Perfil)
 
-[UC03- Consultar Usuário]()
+[UC03- Consultar Usuário](https://github.com/filiperibeiro77/bring_to_me/wiki/UC03-Consultar-Perfil)
 
-[UC04- Excluir Perfil]()
+[UC04- Excluir Perfil](https://github.com/filiperibeiro77/bring_to_me/wiki/UC04-Excluir-Perfil)
 
 [UC05- Manter Sessão](https://github.com/filiperibeiro77/bring_to_me/wiki/UC05-Manter-Sess%C3%A3o)
 
