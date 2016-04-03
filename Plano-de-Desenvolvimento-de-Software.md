@@ -8,7 +8,7 @@ Data|Versão|Descrição|Autor
 28/03/2016|1.0|Criação do documento|Leandro Alves
 31/03/2016|1.1|Requisitos de ambiente desenvolvimento|Victor Henrique
 01/04/2016|1.2|Atualização das datas de entrega|Leandro Alves
-03/04/2016|1.3|Refinamento do documento
+03/04/2016|1.3|Refinamento do documento|Victor Henrique
 
 #### 1.                  Introdução
 Esse documento apresenta uma visão geral sobre o desenvolvimento do projeto B2M (Bring to me).
