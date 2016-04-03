@@ -6,4 +6,13 @@
 
 ### Remover Usuário
 
-![Register](https://lh3.googleusercontent.com/-FmzJFe1xbVY/VwGqV2sjFEI/AAAAAAAAAOk/XG0VndE_ZLUuBZfXJOjHbzSHCw_T8d0RgCCo/s735-Ic42/remover.PNGg)
+![Remover](https://lh3.googleusercontent.com/-FmzJFe1xbVY/VwGqV2sjFEI/AAAAAAAAAOk/XG0VndE_ZLUuBZfXJOjHbzSHCw_T8d0RgCCo/s735-Ic42/remover.PNGg)
+
+### Alterar Usuário
+
+![Update](https://lh3.googleusercontent.com/-FmzJFe1xbVY/VwGqV2sjFEI/AAAAAAAAAOk/XG0VndE_ZLUuBZfXJOjHbzSHCw_T8d0RgCCo/s735-Ic42/remover.PNGg)
+
+
+### Procurar Usuário
+
+![Search](https://lh3.googleusercontent.com/-84x8U6s9dL4/VwGqN5tWJtI/AAAAAAAAAOo/QPugVadpol42Mp65ucaj5hUpzJWDaHFJgCCo/s656-Ic42/pesquisa.PNGg)
