@@ -38,7 +38,9 @@ prevê a produção do software frente a três camadas que possuem comunicação
 A aplicação _Bring to Me_ terá como base a estrutura MVC, isso significa que o usuário só terá contato com a _view_. fará a ligação entre ele e o software. A partir dessa interação, o resultado da mesma servirá de insumo para que as controllers tomem conta dos devidos procedimentos, as chamadas ações lógicas que resultarão em alterações na camada _model_ que por sua vez, servirá para o retorno de informações.
 
 ##### 4.1 Visão Geral
-IMAGEM PACKS APP
+Como já foi citado, a estrutura utilizada MVC, sendo que na imagem abaixo é possível obter uma visão geral do projeto como um todo a partir de suas camadas. As três principais camadas stão dentro da pasta app são elas: _model, view_ e _controller_, que corresponde ao desenvolvimento e produção do software. Os outros pacotes são gerados a partir da forma de trabalho _default_ da plataforma Ruby on Rails, como a de teste. No pacote db o subpacote e arquivos de _migrate_ responsáveis por gerar as migrações da aplicação, ou seja, inserir as devidas colunas nas tabelas do banco de dados. No pacote _config_ têm-se o arquivo _route_ que fará os redirecionamentos, ou seja, gerenciar as rotas da aplicação como um todo, no que tange as urls. O pacote lib tem como função alocar as bibliotecas serão construídos conforme o desenvolvimento do projeto.
+
+![](http://postimg.org/image/ckv6qxf35/)
 
 ##### 4.2 Pacotes no Ponto de Vista da Arquitetura
 IMAGEM PACK VIEW
