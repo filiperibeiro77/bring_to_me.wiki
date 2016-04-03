@@ -5,6 +5,7 @@ Esse documento apresenta uma visão acerca da arquitetura de software que será 
 Este documento apresenta uma visão geral da Arquitetura do software a ser produzido de modo a estabelecer um padrão de projeto que possibilite os desenvolvedores do Bring to Me terem uma melhor noção da arquitetura a ser desenvolvida além de demonstrar ao grande público aspectos relevantes da aplicação.
 
 ##### 1.2 Escopo
+Neste documento serão explicitadas as principais partes da arquitetura proposta para o desenvolvimento da aplicação web denominada Bring to Me. A arquitetura é apresentada a partir de uma série de paradigmas que são formas de ver a arquitetura, seja essa visão lógica, por caso de uso ou por modelo de dados, todas irão dar visões diferentes do que se espera do desenvolvedor para a construção do software. O documento de arquitetura também serve como base para eventuais decisões que causarão grande impacto ao projeto.
 
 ##### 1.3 Visão Geral
 Nesse documento é apresentada a representação da arquitetura, suas metas e restrições. No fim do mesmo, há um comparativo das diferentes visões referentes a parte técnica (visão de casos de uso, a visão lógica e a visão de implementação)
