@@ -18,6 +18,7 @@ Victor Fernandes|[@victorhmf](https://github.com/victorhmf)
 * [[Plano de Desenvolvimento de Software]]
 * [[Requisitos e Rastreabilidade]]
 * [[Glossário]]
+* [[Especificação Suplementar]]
 * [[Diagrama de Atores]]
 * [[Documento de Arquitetura]]
 * [[Folha de Estilo]]
