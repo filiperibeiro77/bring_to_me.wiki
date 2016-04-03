@@ -13,16 +13,13 @@ Ruan Donato|[@ruandonato](https://github.com/ruandonato)
 Victor Fernandes|[@victorhmf](https://github.com/victorhmf)
 
 ### Documentação
-#### Iteração 1
-* [[Diagrama de Atores]]
-* [[Diagrama de Caso de uso1]]
-* [[Documento de Arquitetura]]
-* [[Documento de casos de teste]]
+
 * [[Documento de visão]]
-* [[Folha de Estilo]]
-* [[Glossário]]
 * [[Plano de Desenvolvimento de Software]]
-* [[Plano de Iteração]]
-* [[Política de Utilização do Git]]
 * [[Requisitos e Rastreabilidade]]
+* [[Glossário]]
+* [[Diagrama de Atores]]
+* [[Documento de Arquitetura]]
+* [[Folha de Estilo]]
+* [[Política de Utilização do Git]]
 
