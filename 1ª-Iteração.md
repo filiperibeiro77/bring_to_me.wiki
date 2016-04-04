@@ -9,7 +9,7 @@
 
 [Diagrama de Classes](https://github.com/filiperibeiro77/bring_to_me/wiki/Diagrama-de-Classes-1)
 
-[[Digrama de Sequência]]
+[[Diagrama de Sequência]]
 
 [Diagrama de Casos de Uso](https://github.com/filiperibeiro77/bring_to_me/wiki/Diagrama-de-Caso-de-uso1)
 
