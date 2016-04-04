@@ -7,7 +7,8 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-01/04/2015|1.0|Criação do documento|Ruan
+01/04/20156|1.0|Criação do documento|Ruan Donato
+04/04/2016|1.1|Atualização do documento|Ruan Donato
 #### 1. Introdução
 
 Este documento elucida os termos utilizados por quem está envolvido no ambiente do sistema Bring to me. 
