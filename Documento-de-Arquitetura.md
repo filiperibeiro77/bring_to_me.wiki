@@ -55,7 +55,6 @@ O pacote da _controller_ terá a responsabilidade de executar as decisões lógi
 
 ###### 4.2.3 _View_
 Como dito anteriormente, a camada de visão é responsável por estabelecer uma interação com o usuário final. Com isso, a _view_ acaba sendo um dos pacotes mais importantes de nossa arquitetura, além de pertencer a uma das três camadas principais da aplicação. No padrão da plataforma usada (rails) cada _model_ possui um subpacote dentro do pacote de _views_ sendo que as controllers fazem os devidos procedimentos para cada interação.
-**IMAGEM PACK VIEW**
 
 ###### 4.2.4 _Database_
 Este pacote têm como característica de subpacote mais importante o _migrate_, que como já dito, conterá os arquivos que promoverão as mudanças da aplicação no banco de dados.
