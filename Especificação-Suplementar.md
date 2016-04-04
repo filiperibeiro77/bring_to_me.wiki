@@ -92,4 +92,4 @@ O sistema não requer nenhuma interface de comunicação personalizada.
 
 #### 9.             Padrões Aplicáveis
 ##### 9.1            Compatibilidade com o sistema operacional
-É esperado que o sistema seja compatível com o sistema operacional Ubuntu e Windows nas variadas versões.
+É esperado que o sistema seja compatível com os sistemas operacionais Ubuntu, Windows e iOS nas variadas versões.
