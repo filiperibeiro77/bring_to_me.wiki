@@ -26,19 +26,22 @@ Para este Glossário foram utilizados os seguintes artefatos:
 
 #### 2.                  Definições
 
-##### 2.1  Viajante
+##### 2.1 B2M
+**Definição:** Termo referente ao nome do sistema, abreviação a frase "Bring to me", em inglês, ou "Traga pra mim" em português.
+
+##### 2.2  Viajante
 
 **Definição:** Termo referente a uma pessoa que viajará para algum país do exterior e tem interesse em trazer algum produto e vende-lo no Brasil.
 
 **Exemplo:** Caio - Estados Unidos, Diego - Paris, França. 
 
-##### 2.2 Comprador
+##### 2.3 Comprador
 
 **Definição:** Termo referente a uma pessoa que deseja comprar algum produto de fora do Brasil.
 
 **Exemplo:** Thiago - Desejo iPhone, Ruan - Desejo Macbook.
 
-##### 2.3 Produto
+##### 2.4 Produto
 
 **Definição:** Termo referente ao produto que um comprador deseja comprar de um viajante.
 
