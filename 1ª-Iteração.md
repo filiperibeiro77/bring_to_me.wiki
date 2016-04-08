@@ -30,6 +30,8 @@
 
 |ID| Débito|
 |-----|--------|
-|01|Teste de UC02|
-|02|Teste de UC03|
+|01|Teste  UC02|
+|02|Teste UC04|
 |03|Testes Funcionais|
+|04|Desenvolver UC05|
+|05|Teste UC05|
