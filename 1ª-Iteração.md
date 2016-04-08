@@ -18,3 +18,18 @@
 [Modelo de Banco de Dados](https://github.com/filiperibeiro77/bring_to_me/wiki/Modelo-de-Banco-de-Dados-1)
 
 ## Avaliação dos Resultados
+
+##### Mudanças Solicitadas
+
+|ID| Mudança|
+|-----|--------|
+|01|Mudar o design dos formulários|
+|02|Colocar os formulários em passos|
+
+##### Débitos
+
+|ID| Débito|
+|-----|--------|
+|01|Teste de UC02|
+|02|Teste de UC03|
+|03|Testes Funcionais|
