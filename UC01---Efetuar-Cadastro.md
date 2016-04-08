@@ -37,7 +37,7 @@ ii. Cadastrar-se.
 
 5. O sistema gera uma senha e um login para o usuário. 
 
-6. O sistema registra o cadastro o cadastro do usuário, apresentando uma mensagem de confirmação de cadastro.[ME02]
+6. O sistema registra o cadastro do usuário, apresentando uma mensagem de confirmação de cadastro.[ME02]
 
 7. O caso de uso é encerrado.
 
