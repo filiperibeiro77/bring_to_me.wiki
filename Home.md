@@ -27,3 +27,4 @@ Victor Fernandes|[@victorhmf](https://github.com/victorhmf)
 ### Iterações
 
 * [Iteração 1](https://github.com/filiperibeiro77/bring_to_me/wiki/1%C2%AA-Itera%C3%A7%C3%A3o)
+* [Iteração 2](https://github.com/filiperibeiro77/bring_to_me/wiki/2-%C2%AA-Itera%C3%A7%C3%A3o)
