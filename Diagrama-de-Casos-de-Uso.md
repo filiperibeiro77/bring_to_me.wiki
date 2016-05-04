@@ -1,1 +1,1 @@
-![]https://lh3.googleusercontent.com/-r0DHIIDs8R0/VypCepZZA4I/AAAAAAAAASg/j_u3LtsEOTwESg9pZbyQA7NhgEudsHpXACCo/s500/CasoDeUsoI2.PNG
+![](https://lh3.googleusercontent.com/-r0DHIIDs8R0/VypCepZZA4I/AAAAAAAAASg/j_u3LtsEOTwESg9pZbyQA7NhgEudsHpXACCo/s500/CasoDeUsoI2.PNG)
