@@ -9,13 +9,13 @@
 
 [Diagrama de Classes](https://github.com/filiperibeiro77/bring_to_me/wiki/Diagrama-de-Classes---1%C2%AA-Itera%C3%A7%C3%A3o)
 
-[[Diagrama de Sequência]]
+[Diagrama de Sequência](https://github.com/filiperibeiro77/bring_to_me/wiki/Diagrama-de-Sequ%C3%AAncia---1%C2%AA-Itera%C3%A7%C3%A3o)
 
-[Diagrama de Casos de Uso](https://github.com/filiperibeiro77/bring_to_me/wiki/Diagrama-de-Caso-de-uso1)
+[Diagrama de Casos de Uso](https://github.com/filiperibeiro77/bring_to_me/wiki/Diagrama-de-Caso-de-uso---1%C2%AA-Itera%C3%A7%C3%A3o)
 
-[Casos de Teste](https://github.com/filiperibeiro77/bring_to_me/wiki/Documento-de-casos-de-teste)
+[Casos de Teste](https://github.com/filiperibeiro77/bring_to_me/wiki/Documento-de-casos-de-teste---1%C2%AA-Itera%C3%A7%C3%A3o)
 
-[Modelo de Banco de Dados](https://github.com/filiperibeiro77/bring_to_me/wiki/Modelo-de-Banco-de-Dados-1)
+[Modelo de Banco de Dados](https://github.com/filiperibeiro77/bring_to_me/wiki/Modelo-de-Banco-de-Dados---1%C2%AA-Itera%C3%A7%C3%A3o)
 
 ## Avaliação dos Resultados
 
