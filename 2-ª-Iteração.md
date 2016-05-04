@@ -11,7 +11,7 @@
 
 [Diagrama de Sequência]()
 
-[Diagrama de Casos de Uso](https://github.com/filiperibeiro77/bring_to_me/wiki/Diagrama-de-Casos-de-Uso)
+[Diagrama de Casos de Uso](https://github.com/filiperibeiro77/bring_to_me/wiki/Diagrama-de-Casos-de-Uso---2%C2%AA-Itera%C3%A7%C3%A3o)
 
 [Casos de Teste]()
 
