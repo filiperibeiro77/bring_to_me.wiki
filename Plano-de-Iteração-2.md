@@ -30,14 +30,16 @@ Este documento tem como objetivo levantar o cronograma das atividades a serem ex
 
 ### 2. Plano
 
-"Colocar imagem cronograma"
+![](http://imgur.com/s3tbV1j.png)
 
 ### 3. Recursos
 Os recurso utilizados estão descritos no [Plano de Desenvolvimento de Software](https://github.com/filiperibeiro77/bring_to_me/wiki/Plano-de-Desenvolvimento-de-Software#425----------recursos-do-projeto).
 
 ### 4.Casos de Uso
 
-"Colocar casos de uso definidios"
+[[UC06- Manter Anúncios]]
+
+[[UC07- Visualizar Anúncios]]
 
 ### 5. Critérios de Avaliação
 
