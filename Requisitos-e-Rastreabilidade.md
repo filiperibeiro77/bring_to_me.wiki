@@ -22,8 +22,8 @@ Características
  * P1.N1.C1 - O sistema deve possibilitar a organização dos usuários;
  * P1.N1.C2 - O sistema deve permitir que haja um gerenciamento de relacionamentos entre usuários;
  * P1.N2.C3 - O sistema deve possibilitar o gerenciamento dos produtos;
- * P1.N2.C4 - O sistema deve possibilitar o gerenciamento dos anúncios de viagens;
- * P1.N3.C5 - O sistema deve fornecer relatórios referentes a compra.
+ * P1.N3.C4 - O sistema deve possibilitar o gerenciamento dos anúncios de viagens;
+ * P1.N4.C5 - O sistema deve fornecer relatórios referentes a compra.
 
 ------
 Casos de Uso
