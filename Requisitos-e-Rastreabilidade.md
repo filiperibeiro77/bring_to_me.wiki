@@ -1,6 +1,6 @@
 ## Requisitos levantados para a aplicação
 
-###*Versão 2.0*
+###*Versão 1.3*
 
 Atores:
   * Viajante
@@ -29,7 +29,7 @@ Características
 Casos de Uso
   * P1.N1.C1.UC1 - Manter Sessão;
   * P1.N1.C1.UC2 - Manter Comprador;
-  * P1.N1.C1.UC3 - Manter Viajante
+  * P1.N1.C1.UC3 - Manter Viajante;
   * P1.N1.C1.UC4 - Filtrar Reputação; 
   * P1.N1.C2.UC5 - Gerenciar Relacionamentos;
   * P1.N2.C3.UC6 - Manter Produtos;
