@@ -17,7 +17,7 @@
 
 [Modelo de Banco de Dados]()
 
-[Contrato de Operação]()
+[Contrato de Operações](https://github.com/filiperibeiro77/bring_to_me/wiki/Contrato-de-Opera%C3%A7%C3%B5es)
 
 ## Avaliação dos Resultados
 
