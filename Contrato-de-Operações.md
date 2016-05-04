@@ -5,4 +5,10 @@ Data|Versão|Descrição|Autor
 
 ##Operações
 
-###Operação 1
+###CO 01 - Anunciar Viagem
+
+###CO 02 - Editar Informações de Viagem
+
+###CO 03 - Excluir Viagem
+
+###CO 04 - Visualizar Viagem
