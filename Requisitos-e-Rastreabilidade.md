@@ -40,4 +40,4 @@ Casos de Uso
 
 ------
 Matriz de Rastreabilidade
-![Bring to me](https://lh3.googleusercontent.com/-F_AfK6je7_c/VypVdq2a_FI/AAAAAAAAATU/_MOQpA28vwQDEt0qu7zXM7LytiebBT2XQCCo/s912/rastreabilidade2.PNG)
+![Bring to me](https://lh3.googleusercontent.com/-umFVElXrYdk/Vypg1WAzXrI/AAAAAAAAAUA/Lggcxj4qH1gpGvnb1_aMNJOBRhnNU_mIQCCo/s912/rastreabilidade2.PNG)
