@@ -40,7 +40,36 @@ ii. Cadastrar anúncio de viagem.
 
 ##### 3.2 Fluxos Alternativos
 
-Não há fluxos alternativos.
+###### 3.2.1 Alterar Anúncio
+
+1. O usuário seleciona um anúncio
+ 
+2. O sistema apresenta os campos necessários para preenchimento com as informações atuais.
+
+3. O usuário preenche os campos e solicita a atualização do anúncio.[RN01][ME01]
+
+4. O sistema realiza a validação dos dado preenchidos.[FE01][RN01]
+
+5. O sistema atualiza o cadastro do anúncio, apresentando uma mensagem de confirmação.[ME02]
+
+6. O caso de uso é encerrado.
+
+
+###### 3.2.2 Excluir Anúncio
+
+1. O usuário seleciona um anúncio
+ 
+2. O sistema apresenta os campos necessários para preenchimento com as informações atuais.
+
+3. O usuário seleciona opção "excluir anúncio".
+
+4. O sistema apresenta mensagem de confirmação de exclusão.
+
+5. O usuário confirma a exclusão.[ME03]
+
+5. O sistema exclui o anúncio, apresentando uma mensagem de confirmação.[ME02]
+
+6. O caso de uso é encerrado.
 
 ##### 3.3 Fluxo de Exceção
 
@@ -67,6 +96,8 @@ Não existem pré-condições.
 1. [ME01] – “Dados preenchidos incorretamente”. 
 
 2. [ME02] – “Anúncio cadastrado com sucesso”.
+
+2. [ME03] – “Tem certeza que deseja excluir anúncio?”.
 
 #### 7. REGRAS DE NEGÓCIO
 
