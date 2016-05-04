@@ -11,7 +11,7 @@
 
 [Diagrama de Sequência]()
 
-[Diagrama de Casos de Uso]
+[Diagrama de Casos de Uso]()
 
 [Casos de Teste]()
 
