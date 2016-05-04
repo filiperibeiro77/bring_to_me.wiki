@@ -30,6 +30,7 @@ Pós-condições:
 
 ###CO 03 - Excluir Viagem
 Referência Cruzada: [UC06 - Manter anúncios](https://github.com/filiperibeiro77/bring_to_me/wiki/UC06--Manter-An%C3%BAncios)
+
 Pré-condições: 
 * O viajante está devidamente autenticado no sistema.
 * O possui uma viagem cadastrada no sistema
