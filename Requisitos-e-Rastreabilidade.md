@@ -36,6 +36,7 @@ Casos de Uso
   * P1.N2.C3.UC7 - Filtrar Produtos;
   * P1.N3.C4.UC8 - Gerenciar Compras;
   * P1.N4.C5.UC9 - Manter Anúncios;
+  * P1.N4.C5.UC10 - Visualizar Anúncios.
 
 ------
 Matriz de Rastreabilidade
