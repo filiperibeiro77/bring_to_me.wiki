@@ -39,7 +39,7 @@ Os recurso utilizados estão descritos no [Plano de Desenvolvimento de Software]
 
 [[UC06- Manter Anúncios]]
 
-[[UC07- Visualizar Anúncios]]
+[[UC07- Visualizar Anúncios]](https://github.com/filiperibeiro77/bring_to_me/wiki/UC07--Visualizar-An%C3%BAncio)
 
 ### 5. Critérios de Avaliação
 
