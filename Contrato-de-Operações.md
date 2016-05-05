@@ -8,7 +8,7 @@ Data|Versão|Descrição|Autor
 ##Operações
 
 ###CO 01 - Anunciar Viagem
-Nome da Operação: AnunciarViagem()
+**Nome da Operação**: AnunciarViagem()
 
 **Referência Cruzada**: [UC06 - Manter anúncios](https://github.com/filiperibeiro77/bring_to_me/wiki/UC06--Manter-An%C3%BAncios)
 
@@ -19,6 +19,8 @@ Nome da Operação: AnunciarViagem()
 * Uma nova instância de Viagem é criada com suas informações básicas.
 
 ###CO 02 - Editar Informações de Viagem
+**Nome da Operação**: EditarViagem()
+
 **Referência Cruzada**: [UC06 - Manter anúncios](https://github.com/filiperibeiro77/bring_to_me/wiki/UC06--Manter-An%C3%BAncios)
 
 **Pré-condições**:
@@ -29,6 +31,8 @@ Nome da Operação: AnunciarViagem()
 * A instância de Viagem é editada com as novas informações inseridas.
 
 ###CO 03 - Excluir Viagem
+**Nome da Operação**: ExcluirViagem()
+
 **Referência Cruzada**: [UC06 - Manter anúncios](https://github.com/filiperibeiro77/bring_to_me/wiki/UC06--Manter-An%C3%BAncios)
 
 **Pré-condições**:
@@ -40,6 +44,8 @@ Nome da Operação: AnunciarViagem()
 * É impossível outros usuários visualizarem informações referentes a viagem
 
 ###CO 04 - Visualizar Viagem
+**Nome da Operação**: VisualizarViagem()
+
 **Referência Cruzada**: [UC07 - Visualizar anúncios](https://github.com/filiperibeiro77/bring_to_me/wiki/UC07--Visualizar-An%C3%BAncios)
 
 **Pré-condições**:
