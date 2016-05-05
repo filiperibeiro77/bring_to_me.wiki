@@ -17,6 +17,7 @@ Data|Versão|Descrição|Autor
 
 **Pós-condições**:
 * Uma nova instância de Viagem é criada com suas informações básicas.
+* A nova instância é associada ao viajante que a criou
 
 ###CO 02 - Editar Informações de Viagem
 **Nome da Operação**: EditarViagem()
@@ -25,7 +26,7 @@ Data|Versão|Descrição|Autor
 
 **Pré-condições**:
 * O viajante está devidamente autenticado no sistema.
-* O possui uma viagem cadastrada no sistema
+* O viajante possui uma viagem cadastrada no sistema
 
 **Pós-condições**:
 * A instância de Viagem é editada com as novas informações inseridas.
@@ -37,7 +38,8 @@ Data|Versão|Descrição|Autor
 
 **Pré-condições**:
 * O viajante está devidamente autenticado no sistema.
-* O possui uma viagem cadastrada no sistema
+* O viajante possui uma viagem cadastrada no sistema
+* A instância removida, perde todas as suas associações com o viajante que a criou
 
 **Pós-condições**:
 * A referente instância de viagem é removida junto com suas informações.
