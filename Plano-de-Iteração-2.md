@@ -37,7 +37,7 @@ Os recurso utilizados estão descritos no [Plano de Desenvolvimento de Software]
 
 ### 4.Casos de Uso
 
-[[UC06- Manter Anúncios]]
+[UC06- Manter Anúncios](https://github.com/filiperibeiro77/bring_to_me/wiki/UC06--Manter-An%C3%BAncio)
 
 [UC07- Visualizar Anúncios](https://github.com/filiperibeiro77/bring_to_me/wiki/UC07--Visualizar-An%C3%BAncio)
 
