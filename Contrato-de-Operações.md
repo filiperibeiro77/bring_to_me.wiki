@@ -39,11 +39,11 @@ Data|Versão|Descrição|Autor
 **Pré-condições**:
 * O viajante está devidamente autenticado no sistema.
 * O viajante possui uma viagem cadastrada no sistema
-* A instância removida, perde todas as suas associações com o viajante que a criou
 
 **Pós-condições**:
 * A referente instância de viagem é removida junto com suas informações.
 * É impossível outros usuários visualizarem informações referentes a viagem
+* A instância removida, perde todas as suas associações com o viajante que a criou
 
 ###CO 04 - Visualizar Viagem
 **Nome da Operação**: VisualizarViagem()
