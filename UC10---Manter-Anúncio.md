@@ -1,4 +1,4 @@
-## **Especificação de caso de Uso - UC10 - Manter Anúncio**
+## **Especificação de caso de Uso - UC10 Manter Anúncio**
 
 ###  ***Bring to Me***
    
