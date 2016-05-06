@@ -7,18 +7,18 @@ Atores:
   * Comprador
 
 ------
-Problema
+## Problema
  * P1.  Falta de comunicação entre viajantes e consumidores de produtos importados
 
 ------
-Necessidades
+## Necessidades
  * P1.N1 - Criação de uma central de relacionamentos;
  * P1.N2-  Gerenciamento de produtos importados;
  * P1.N3 - Visibilidade dos detalhes da compra;
  * P1.N4 - Gerenciamento de Anúncios de viagens;
 
 ------
-Características 
+## Características 
  * P1.N1.C1 - O sistema deve possibilitar a organização dos usuários;
  * P1.N1.C2 - O sistema deve permitir que haja um gerenciamento de relacionamentos entre usuários;
  * P1.N2.C3 - O sistema deve possibilitar o gerenciamento dos produtos;
@@ -26,7 +26,7 @@ Características
  * P1.N4.C5 - O sistema deve possibilitar o gerenciamento dos anúncios de viagens;
 
 ------
-Casos de Uso
+## Casos de Uso
   * P1.N1.C1.UC1 - Efetuar Cadastro;
   * P1.N1.C1.UC2 - Alterar Perfil;
   * P1.N1.C1.UC3 - Consultar Usuário;
@@ -40,5 +40,5 @@ Casos de Uso
   * P1.N4.C5.UC10 - Visualizar Anúncios.
 
 ------
-Matriz de Rastreabilidade
+## Matriz de Rastreabilidade
 ![Bring to me](https://lh3.googleusercontent.com/-Jh_wyALHf-M/VyvwLqmMFcI/AAAAAAAAAWY/pLklWDDwKEgHnUPi6xNX8KnG3XZBGHIjQCCo/s912/rastreabilidade2.png)
