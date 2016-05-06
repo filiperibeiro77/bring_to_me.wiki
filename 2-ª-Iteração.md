@@ -13,7 +13,7 @@
 
 [Diagrama de Casos de Uso](https://github.com/filiperibeiro77/bring_to_me/wiki/Diagrama-de-Casos-de-Uso---2%C2%AA-Itera%C3%A7%C3%A3o)
 
-[Casos de Teste]()
+[Casos de Teste](https://github.com/filiperibeiro77/bring_to_me/wiki/Documento-de-casos-de-teste---2%C2%AA-Itera%C3%A7%C3%A3o)
 
 [Modelo de Banco de Dados](https://github.com/filiperibeiro77/bring_to_me/wiki/Modelo-de-Banco-de-Dados---2%C2%AA-Itera%C3%A7%C3%A3o)
 
