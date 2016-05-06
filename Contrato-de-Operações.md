@@ -47,7 +47,7 @@ Data|Versão|Descrição|Autor
 ###CO 04 - Visualizar Viagem
 **Nome da Operação**: VisualizarViagem()
 
-**Referência Cruzada**: [UC07 - Visualizar anúncios](https://github.com/filiperibeiro77/bring_to_me/wiki/UC07--Visualizar-An%C3%BAncios)
+**Referência Cruzada**: [UC07 - Visualizar anúncios](https://github.com/filiperibeiro77/bring_to_me/wiki/UC07--Visualizar-An%C3%BAncio)
 
 **Pré-condições**:
 * O viajante, ou comprador está devidamente autenticado no sistema.
