@@ -1,4 +1,4 @@
-## **Especificação de caso de Uso - UC07 Visualizar Anúncio**
+## **Especificação de caso de Uso - UC11 Visualizar Anúncio**
 
 ###  ***Bring to Me***
    
