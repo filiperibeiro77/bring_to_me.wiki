@@ -27,14 +27,15 @@ Características
 
 ------
 Casos de Uso
-  * P1.N1.C1.UC1 - Manter Sessão;
-  * P1.N1.C1.UC2 - Manter Comprador;
-  * P1.N1.C1.UC3 - Manter Viajante;
-  * P1.N1.C1.UC4 - Filtrar Reputação; 
-  * P1.N1.C2.UC5 - Gerenciar Relacionamentos;
-  * P1.N2.C3.UC6 - Manter Produtos;
-  * P1.N2.C3.UC7 - Filtrar Produtos;
-  * P1.N3.C4.UC8 - Gerenciar Compras;
+  * P1.N1.C1.UC1 - Efetuar Cadastro;
+  * P1.N1.C1.UC2 - Alterar Perfil;
+  * P1.N1.C1.UC3 - Consultar Usuário;
+  * P1.N1.C1.UC4 - Excluir Perfil; 
+  * P1.N1.C1.UC5 - Manter Sessão; 
+  * P1.N1.C2.UC6 - Gerenciar Relacionamentos;
+  * P1.N2.C3.UC7 - Manter Produtos;
+  * P1.N2.C3.UC8 - Filtrar Produtos;
+  * P1.N3.C4.UC9 - Gerenciar Compras;
   * P1.N4.C5.UC9 - Manter Anúncios;
   * P1.N4.C5.UC10 - Visualizar Anúncios.
 
