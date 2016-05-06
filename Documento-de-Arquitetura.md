@@ -76,6 +76,9 @@ Os casos de uso que servem para dar uma melhor visão da arquitetura são:
 * [UC03-Consultar Perfil](https://github.com/filiperibeiro77/bring_to_me/wiki/UC03-Consultar-Perfil)
 * [UC04-Excluir Perfil](https://github.com/filiperibeiro77/bring_to_me/wiki/UC04-Excluir-Perfil)
 * [UC05-Manter Sessão](https://github.com/filiperibeiro77/bring_to_me/wiki/UC05-Manter-Sess%C3%A3o)
+* [UC06- Manter Anúncios](https://github.com/filiperibeiro77/bring_to_me/wiki/UC06--Manter-An%C3%BAncio)
+* [UC07- Visualizar Anúncios](https://github.com/filiperibeiro77/bring_to_me/wiki/UC07--Visualizar-An%C3%BAncio)
+
 
 -----------
 #### 7. Visão de Dados
