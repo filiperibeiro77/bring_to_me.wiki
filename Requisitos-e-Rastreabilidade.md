@@ -36,8 +36,8 @@ Atores:
   * P1.N2.C3.UC7 - Manter Produtos;
   * P1.N2.C3.UC8 - Filtrar Produtos;
   * P1.N3.C4.UC9 - Gerenciar Compras;
-  * P1.N4.C5.UC9 - Manter Anúncios;
-  * P1.N4.C5.UC10 - Visualizar Anúncios.
+  * P1.N4.C5.UC10 - Manter Anúncios;
+  * P1.N4.C5.UC11 - Visualizar Anúncios.
 
 ------
 ### Matriz de Rastreabilidade
