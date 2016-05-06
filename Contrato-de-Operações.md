@@ -10,7 +10,7 @@ Data|Versão|Descrição|Autor
 ###CO 01 - Anunciar Viagem
 **Nome da Operação**: AnunciarViagem()
 
-**Referência Cruzada**: [UC06 - Manter anúncios](https://github.com/filiperibeiro77/bring_to_me/wiki/UC06--Manter-An%C3%BAncios)
+**Referência Cruzada**: [UC06 - Manter anúncios](https://github.com/filiperibeiro77/bring_to_me/wiki/UC06--Manter-An%C3%BAncio)
 
 **Pré-condições**:
 * O viajante está devidamente autenticado no sistema.
@@ -22,7 +22,7 @@ Data|Versão|Descrição|Autor
 ###CO 02 - Editar Informações de Viagem
 **Nome da Operação**: EditarViagem()
 
-**Referência Cruzada**: [UC06 - Manter anúncios](https://github.com/filiperibeiro77/bring_to_me/wiki/UC06--Manter-An%C3%BAncios)
+**Referência Cruzada**: [UC06 - Manter anúncios](https://github.com/filiperibeiro77/bring_to_me/wiki/UC06--Manter-An%C3%BAncio)
 
 **Pré-condições**:
 * O viajante está devidamente autenticado no sistema.
@@ -34,8 +34,7 @@ Data|Versão|Descrição|Autor
 ###CO 03 - Excluir Viagem
 **Nome da Operação**: ExcluirViagem()
 
-**Referência Cruzada**: [UC06 - Manter anúncios](https://github.com/filiperibeiro77/bring_to_me/wiki/UC06--Manter-An%C3%BAncios)
-
+**Referência Cruzada**: [UC06 - Manter anúncios](https://github.com/filiperibeiro77/bring_to_me/wiki/UC06--Manter-An%C3%BAncio)
 **Pré-condições**:
 * O viajante está devidamente autenticado no sistema.
 * O viajante possui uma viagem cadastrada no sistema
