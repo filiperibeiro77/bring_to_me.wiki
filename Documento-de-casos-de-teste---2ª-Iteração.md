@@ -1,4 +1,4 @@
-* ##[[UC05 Manter Sessão]]
+* ##UC05 Manter Sessão
 
    * #### CT01 - criar sessão para login de usuário
       **Descrição:** Este caso de teste tem por objetivo testar se a sessão foi efetuada com sucesso após o      usuário realizar login corretamente.
@@ -10,7 +10,7 @@
       **Dado requeridos:** Nome, telefone, endereço, email, senha e confirmação de senha.
 
 
-* ##[[UC06 Manter Anúncio]]
+* ##UC06 Manter Anúncio
 
    * #### CT01 - Cadastrar anúncio de viagem com todos os dados preenchidos corretamente
 
@@ -23,7 +23,7 @@
       **Dado requeridos:** Origem, Destino, Data de ida, Data de volta.
 
 
-* ##[[UC07 Visualizar Anúncio]]
+* ##UC07 Visualizar Anúncio
 
    * #### CT01 - Visualizar anúncio de viagem
 
