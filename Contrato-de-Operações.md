@@ -13,7 +13,7 @@ Data|Versão|Descrição|Autor
 **Referência Cruzada**: [UC06 - Manter anúncios](https://github.com/filiperibeiro77/bring_to_me/wiki/UC06--Manter-An%C3%BAncio)
 
 **Pré-condições**:
-* O viajante está devidamente autenticado no sistema.
+* O viajante estar devidamente autenticado no sistema.
 
 **Pós-condições**:
 * Uma nova instância de Viagem é criada com suas informações básicas.
@@ -25,7 +25,7 @@ Data|Versão|Descrição|Autor
 **Referência Cruzada**: [UC06 - Manter anúncios](https://github.com/filiperibeiro77/bring_to_me/wiki/UC06--Manter-An%C3%BAncio)
 
 **Pré-condições**:
-* O viajante está devidamente autenticado no sistema.
+* O viajante estar devidamente autenticado no sistema.
 * O viajante possui uma viagem cadastrada no sistema
 
 **Pós-condições**:
@@ -36,7 +36,7 @@ Data|Versão|Descrição|Autor
 
 **Referência Cruzada**: [UC06 - Manter anúncios](https://github.com/filiperibeiro77/bring_to_me/wiki/UC06--Manter-An%C3%BAncio)
 **Pré-condições**:
-* O viajante está devidamente autenticado no sistema.
+* O viajante estar devidamente autenticado no sistema.
 * O viajante possui uma viagem cadastrada no sistema
 
 **Pós-condições**:
@@ -50,7 +50,7 @@ Data|Versão|Descrição|Autor
 **Referência Cruzada**: [UC07 - Visualizar anúncios](https://github.com/filiperibeiro77/bring_to_me/wiki/UC07--Visualizar-An%C3%BAncio)
 
 **Pré-condições**:
-* O viajante, ou comprador está devidamente autenticado no sistema.
+* O viajante, ou comprador estar devidamente autenticado no sistema.
 
 **Pós-condições**:
 * Não se aplica.
