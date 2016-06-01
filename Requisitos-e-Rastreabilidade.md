@@ -32,13 +32,15 @@ Atores:
   * P1.N1.C1.UC3 - Consultar Usuário;
   * P1.N1.C1.UC4 - Excluir Perfil; 
   * P1.N1.C1.UC5 - Manter Sessão; 
-  * P1.N1.C2.UC6 - Gerenciar Relacionamentos;
-  * P1.N2.C3.UC7 - Manter Produtos;
-  * P1.N2.C3.UC8 - Filtrar Produtos;
-  * P1.N3.C4.UC9 - Gerenciar Compras;
-  * P1.N4.C5.UC10 - Manter Anúncios;
-  * P1.N4.C5.UC11 - Visualizar Anúncios.
+  * P1.N1.C2.UC6 - Enviar Mensagem;
+  * P1.N1.C2.UC7 - Visualizar Mensagem;
+  * P1.N1.C2.UC8 - Excluir Mensagem;
+  * P1.N2.C3.UC9 - Filtrar Produtos;
+  * P1.N2.C3.UC10 - Manter Produtos;
+  * P1.N3.C4.UC11 - Gerenciar Compras;
+  * P1.N4.C5.UC12 - Manter Anúncios;
+  * P1.N4.C5.UC13 - Visualizar Anúncios.
 
 ------
 ### Matriz de Rastreabilidade
-![Bring to me](https://lh3.googleusercontent.com/-yWh2McfBuFo/V05rWC5W_7I/AAAAAAAAAYA/HFuhaoxgf2AmygthQo75_Yvd7TMJ_4SrgCCo/s937/rastreabilidade3.PNG)
+![Bring to me](https://lh3.googleusercontent.com/-sYiWwr-C5q4/V05s6Q1giyI/AAAAAAAAAYQ/JyHCQxbjlGU-Q3WcbPlOma3z3TMneyLHgCCo/s900/rastreabilidade3.PNG)
