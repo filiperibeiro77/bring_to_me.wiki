@@ -3,7 +3,7 @@
 
 ## Artefatos produzidos:
 
-[Plano de Iteração]()
+[Plano de Iteração](https://github.com/filiperibeiro77/bring_to_me/wiki/Plano-de-Itera%C3%A7%C3%A3o-3)
 
 [Modelo de Domínio]()
 
