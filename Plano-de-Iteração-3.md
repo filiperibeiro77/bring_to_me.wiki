@@ -30,7 +30,7 @@ Este documento tem como objetivo levantar o cronograma das atividades a serem ex
 
 ### 2. Plano
 
-![]()
+![](http://imgur.com/s3tbV1j.png)
 
 ### 3. Recursos
 Os recurso utilizados estão descritos no [Plano de Desenvolvimento de Software](https://github.com/filiperibeiro77/bring_to_me/wiki/Plano-de-Desenvolvimento-de-Software#425----------recursos-do-projeto).
