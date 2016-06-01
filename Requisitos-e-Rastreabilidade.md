@@ -41,4 +41,4 @@ Atores:
 
 ------
 ### Matriz de Rastreabilidade
-![Bring to me](https://lh3.googleusercontent.com/-Jh_wyALHf-M/VyvwLqmMFcI/AAAAAAAAAWY/pLklWDDwKEgHnUPi6xNX8KnG3XZBGHIjQCCo/s912/rastreabilidade2.png)
+![Bring to me](https://lh3.googleusercontent.com/-yWh2McfBuFo/V05rWC5W_7I/AAAAAAAAAYA/HFuhaoxgf2AmygthQo75_Yvd7TMJ_4SrgCCo/s937/rastreabilidade3.PNG)
