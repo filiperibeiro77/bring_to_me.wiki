@@ -1,4 +1,4 @@
-## **Especificação de caso de Uso - UC10 Manter Anúncio**
+## **Especificação de caso de Uso - UC09 Manter Anúncio**
 
 ###  ***Bring to Me***
    
@@ -9,7 +9,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 04/05/2016| 1.0 |Elaboração do documento |Leandro Alves
 
-#### 1. Caso de Uso: UC06 - Manter Anúncio
+#### 1. Caso de Uso: UC09 - Manter Anúncio
 
 ##### 1.2 Breve Descrição
 
