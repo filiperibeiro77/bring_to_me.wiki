@@ -37,9 +37,11 @@ Os recurso utilizados estão descritos no [Plano de Desenvolvimento de Software]
 
 ### 4.Casos de Uso
 
-[UCX-]()
+[[UC06- Enviar Mensagem]]
 
-[UCX-]() 
+[[UC07- Visualizar Mensagem]]
+
+[[UC08- Excluir Mensagem]]
 
 ### 5. Critérios de Avaliação
 
