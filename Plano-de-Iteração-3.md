@@ -39,9 +39,9 @@ Os recurso utilizados estão descritos no [Plano de Desenvolvimento de Software]
 
 [UC06- Enviar Mensagem](https://github.com/filiperibeiro77/bring_to_me/wiki/UC06--Enviar-Mensagem)
 
-[[UC07- Visualizar Mensagem]](https://github.com/filiperibeiro77/bring_to_me/wiki/UC07--Visualizar-Mensagem)
+[UC07- Visualizar Mensagem](https://github.com/filiperibeiro77/bring_to_me/wiki/UC07--Visualizar-Mensagem)
 
-[[UC08- Excluir Mensagem]](https://github.com/filiperibeiro77/bring_to_me/wiki/UC08--Excluir-Mensagem)
+[UC08- Excluir Mensagem](https://github.com/filiperibeiro77/bring_to_me/wiki/UC08--Excluir-Mensagem)
 
 [UC11 - Manter Categorias](https://github.com/filiperibeiro77/bring_to_me/wiki/UC11-Manter-categorias)
 
