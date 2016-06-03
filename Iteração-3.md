@@ -7,7 +7,7 @@
 
 [Modelo de Domínio](https://github.com/filiperibeiro77/bring_to_me/wiki/Modelo-de-Dom%C3%ADnio---3%C2%AA-Itera%C3%A7%C3%A3o)
 
-[Diagrama de Classes]()
+[Diagrama de Classes](https://github.com/filiperibeiro77/bring_to_me/wiki/Diagrama-de-Classes---3%C2%AA-Itera%C3%A7%C3%A3o)
 
 [Diagrama de Sequência](https://github.com/filiperibeiro77/bring_to_me/wiki/Diagrama-de-Sequ%C3%AAncia-Itera%C3%A7%C3%A3o-3)
 
