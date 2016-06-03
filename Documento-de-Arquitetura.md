@@ -71,16 +71,16 @@ No pacote _test_, como o nome sugere, são alocados os arquivos de testes, organ
 -----------
 #### 5. Visão de Casos de Uso
 Os casos de uso que servem para dar uma melhor visão da arquitetura são:
-* [UC01 Efetuar Cadastro](https://github.com/filiperibeiro77/bring_to_me/wiki/UC01---Efetuar-Cadastro)
-* [UC02 Alterar Perfil](https://github.com/filiperibeiro77/bring_to_me/wiki/UC02---Alterar-Perfil)
-* [UC03-Consultar Perfil](https://github.com/filiperibeiro77/bring_to_me/wiki/UC03-Consultar-Perfil)
-* [UC04-Excluir Perfil](https://github.com/filiperibeiro77/bring_to_me/wiki/UC04-Excluir-Perfil)
-* [UC05-Manter Sessão](https://github.com/filiperibeiro77/bring_to_me/wiki/UC05-Manter-Sess%C3%A3o)
-* [UC06- Enviar Mensagem](https://github.com/filiperibeiro77/bring_to_me/wiki/UC06--Enviar-Mensagem)
-* [UC07- Visualizar Mensagem](https://github.com/filiperibeiro77/bring_to_me/wiki/UC07--Visualizar-Mensagem)
-* [UC08- Excluir Mensagem](https://github.com/filiperibeiro77/bring_to_me/wiki/UC08--Excluir-Mensagem)
-* [UC09- Manter Anúncios](https://github.com/filiperibeiro77/bring_to_me/wiki/UC09---Manter-An%C3%BAncio)
-* [UC10- Visualizar Anúncios](https://github.com/filiperibeiro77/bring_to_me/wiki/UC10--Visualizar-An%C3%BAncio)
+* [UC01 - Efetuar Cadastro](https://github.com/filiperibeiro77/bring_to_me/wiki/UC01---Efetuar-Cadastro)
+* [UC02 - Alterar Perfil](https://github.com/filiperibeiro77/bring_to_me/wiki/UC02---Alterar-Perfil)
+* [UC03 - Consultar Perfil](https://github.com/filiperibeiro77/bring_to_me/wiki/UC03-Consultar-Perfil)
+* [UC04 - Excluir Perfil](https://github.com/filiperibeiro77/bring_to_me/wiki/UC04-Excluir-Perfil)
+* [UC05 - Manter Sessão](https://github.com/filiperibeiro77/bring_to_me/wiki/UC05-Manter-Sess%C3%A3o)
+* [UC06 - Enviar Mensagem](https://github.com/filiperibeiro77/bring_to_me/wiki/UC06--Enviar-Mensagem)
+* [UC07 - Visualizar Mensagem](https://github.com/filiperibeiro77/bring_to_me/wiki/UC07--Visualizar-Mensagem)
+* [UC08 - Excluir Mensagem](https://github.com/filiperibeiro77/bring_to_me/wiki/UC08--Excluir-Mensagem)
+* [UC09 - Manter Anúncios](https://github.com/filiperibeiro77/bring_to_me/wiki/UC09---Manter-An%C3%BAncio)
+* [UC10 - Visualizar Anúncios](https://github.com/filiperibeiro77/bring_to_me/wiki/UC10--Visualizar-An%C3%BAncio)
 * [UC11 - Manter Categorias](https://github.com/filiperibeiro77/bring_to_me/wiki/UC11-Manter-categorias)
 * [UC12 - Filtrar Anúncios por Categoria](https://github.com/filiperibeiro77/bring_to_me/wiki/UC12---Filtrar-por-Categoria)
 
