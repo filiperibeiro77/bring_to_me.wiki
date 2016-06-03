@@ -9,7 +9,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 01/06/2016| 1.0 |Elaboração do documento |Filipe Ribeiro
 
-#### 1. Caso de Uso: UC10 - Filtrar por Categoria
+#### 1. Caso de Uso: UC12 - Filtrar por Categoria
 
 ##### 1.2 Breve Descrição
 
