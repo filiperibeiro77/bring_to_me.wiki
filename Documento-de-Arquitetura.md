@@ -61,8 +61,8 @@ O pacote da _controller_ terá a responsabilidade de executar as decisões lógi
 Como dito anteriormente, a camada de visão é responsável por estabelecer uma interação com o usuário final. Com isso, a _view_ acaba sendo um dos pacotes mais importantes de nossa arquitetura, além de pertencer a uma das três camadas principais da aplicação. No padrão da plataforma usada (rails) cada _model_ possui um subpacote dentro do pacote de _views_ sendo que as controllers fazem os devidos procedimentos para cada interação.
 
 ###### 4.2.4 _Database_
-Este pacote têm como característica de subpacote mais importante o _migrate_, que como já dito, conterá os arquivos que promoverão as mudanças da aplicação no banco de dados.
-![](http://i64.tinypic.com/15f59xk.png)
+Este pacote têm como característica de subpacote mais importante o _migrate_, que como já dito, conterá os arquivos que promoverão as mudanças da aplicação no banco de dados.Há também um arquivo _seed_ que têm como principal objetivo persistir alguns objetos no banco de dados, serve como um pequeno _parser_
+![](http://i.imgur.com/elzN4Ju.png)
 
 ###### 4.2.5 _Test_
 No pacote _test_, como o nome sugere, são alocados os arquivos de testes, organizados por subpacotes similares aos contidos na pasta app, porém sem um pacote para _views_. Os testes para _models_ são chamados unitários, já os testes das _controllers_ são chamados de testes funcionais.
