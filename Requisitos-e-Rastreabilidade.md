@@ -33,7 +33,11 @@ Atores:
   * P1.N1.C2.UC8 - Excluir Mensagem;
   * P1.N2.C3.UC9 - Manter Anúncios;
   * P1.N2.C3.UC10 - Visualizar Anúncios.
+  * P1.N2.C3.UC11 - Manter Categorias de Anúncio.
+  * P1.N2.C3.UC12 - Filtrar Anuncios por Categoria.
+
+
 
 ------
 ### Matriz de Rastreabilidade
-![Bring to me](https://lh3.googleusercontent.com/-1NRLmlkbg3M/V1DnqQkdR5I/AAAAAAAAAa0/QczZVZJ2Oa0wmvguIzc21SHIo8DX_UM-gCCo/s956/rastreabilidade3.PNG)
+![Bring to me](https://lh3.googleusercontent.com/-I0YB1WoqqCs/V1Dt6xGys-I/AAAAAAAAAbQ/Qn9WR7vDIfQDf69RsDQajkLuF1bjWHltgCCo/s912/rastreabilidade3.PNG)
