@@ -17,7 +17,7 @@
 
 [Modelo de Banco de Dados](https://github.com/filiperibeiro77/bring_to_me/wiki/Modelo-de-Banco-de-Dados---3%C2%AA-Itera%C3%A7%C3%A3o)
 
-[Contrato de Operações]()
+[Contrato de Operações](https://github.com/filiperibeiro77/bring_to_me/wiki/Contrato-de-Opera%C3%A7%C3%A3o-Itera%C3%A7%C3%A3o-3)
 
 ## Avaliação dos Resultados
 
