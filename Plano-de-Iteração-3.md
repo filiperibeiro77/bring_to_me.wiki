@@ -37,15 +37,15 @@ Os recurso utilizados estão descritos no [Plano de Desenvolvimento de Software]
 
 ### 4.Casos de Uso
 
-[[UC06- Enviar Mensagem]]
+[UC06- Enviar Mensagem](https://github.com/filiperibeiro77/bring_to_me/wiki/UC06--Enviar-Mensagem)
 
-[[UC07- Visualizar Mensagem]]
+[[UC07- Visualizar Mensagem]](https://github.com/filiperibeiro77/bring_to_me/wiki/UC07--Visualizar-Mensagem)
 
-[[UC08- Excluir Mensagem]]
+[[UC08- Excluir Mensagem]](https://github.com/filiperibeiro77/bring_to_me/wiki/UC08--Excluir-Mensagem)
 
-[UC09 - Manter Categorias](https://github.com/filiperibeiro77/bring_to_me/wiki/UC09-Manter-categorias)
+[UC11 - Manter Categorias](https://github.com/filiperibeiro77/bring_to_me/wiki/UC11-Manter-categorias)
 
-[UC10 - Filtrar por Categoria](https://github.com/filiperibeiro77/bring_to_me/wiki/UC-10---Filtrar-por-Categoria)
+[UC12 - Filtrar Anúncios por Categoria](https://github.com/filiperibeiro77/bring_to_me/wiki/UC12---Filtrar-por-Categoria)
 
 ### 5. Critérios de Avaliação
 
