@@ -29,7 +29,7 @@ Atores:
   * P1.N1.C1.UC4 - Excluir Perfil; 
   * P1.N1.C1.UC5 - Manter Sessão; 
   * P1.N1.C2.UC6 - Enviar Mensagem;
-  * P1.N1.C2.UC7 - Visualizar Mensagem;
+  * P1.N1.C2.UC7 - Listar Mensagens;
   * P1.N1.C2.UC8 - Excluir Mensagem;
   * P1.N2.C3.UC9 - Manter Anúncios;
   * P1.N2.C3.UC10 - Visualizar Anúncios.
