@@ -8,6 +8,7 @@
 **Pré-condições**:
 * O viajante ou comprador deve estar devidamente autenticado no sistema.
 * O viajante deve possuir uma viagem cadastrada no sistema.
+* O viajante deve ter criado uma instância de anúncio.
 
 **Pós-condições**:
 * Uma nova instância de Mensagem é criada com o conteúdo da mensagem.
@@ -22,6 +23,7 @@
 **Pré-condições**:
 * O viajante ou comprador deve estar devidamente autenticado no sistema.
 * O viajante possui uma viagem cadastrada no sistema.
+* O viajante deve ter criado uma instância de anúncio.
 * Deve existir uma instância de Chat criada.
 
 **Pós-condições**:
@@ -35,6 +37,7 @@
 
 **Pré-condições**:
 * O viajante, ou comprador estar devidamente autenticado no sistema.
+* O viajante deve ter criado uma instância de anúncio.
 * Deve existir uma instância de Chat criada.
 
 **Pós-condições**:
