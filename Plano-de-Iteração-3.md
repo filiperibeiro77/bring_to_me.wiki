@@ -43,6 +43,8 @@ Os recurso utilizados estão descritos no [Plano de Desenvolvimento de Software]
 
 [[UC08- Excluir Mensagem]]
 
+[[UC09 - Manter Categorias]](https://github.com/filiperibeiro77/bring_to_me/wiki/UC09-Manter-categorias)
+
 ### 5. Critérios de Avaliação
 
 Todos os casos de uso implantados, devem estar devidamente testados , com uma cobertura de teste de no mínimo 85%. A aplicação deve possuir também nota superior a 3 no Code Climate e testes funcionais deverão ser realizados para validação das funcionalidades implementadas.
