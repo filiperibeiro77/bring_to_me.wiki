@@ -9,7 +9,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 25/05/2016| 1.0 |Elaboração do documento |Filipe Ribeiro
 
-#### 1. Caso de Uso: UC09 - Manter Categorias
+#### 1. Caso de Uso: UC11 - Manter Categorias
 
 ##### 1.2 Breve Descrição
 
