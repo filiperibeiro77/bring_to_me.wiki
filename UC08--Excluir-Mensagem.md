@@ -35,7 +35,7 @@ O caso de uso se inicia quando o usuário visualizar uma mensagem
 
 ##### 3.2 Fluxos Alternativos
 
-###### 1. [FE04] - Cancelamento na mensagem de confirmação.
+###### 1. [FA01] - Cancelamento na mensagem de confirmação.
 
 1. O usuário seleciona a opção cancelar na opção de confirmação.
 2. O caso de uso retorna ao início da operação.
