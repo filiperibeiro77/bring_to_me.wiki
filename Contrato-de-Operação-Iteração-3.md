@@ -3,7 +3,7 @@
 ###CO 01 - Nova Mensagem
 **Nome da Operação**: novaMensagem()
 
-**Referência Cruzada**:
+**Referência Cruzada**: [[UC06- Enviar Mensagem]]
 
 **Pré-condições**:
 * O viajante ou comprador deve estar devidamente autenticado no sistema.
@@ -18,7 +18,7 @@
 ###CO 03 - Excluir Mensagem
 **Nome da Operação**: ExcluirMensagem()
 
-**Referência Cruzada**: 
+**Referência Cruzada**: [[UC08- Excluir Mensagem]]
 
 **Pré-condições**:
 * O viajante ou comprador deve estar devidamente autenticado no sistema.
@@ -33,7 +33,7 @@
 ###CO 04 - Listar Mensagens
 **Nome da Operação**: listarMensagens()
 
-**Referência Cruzada**: 
+**Referência Cruzada**: [[UC07- Visualizar Mensagem]]
 
 **Pré-condições**:
 * O viajante, ou comprador estar devidamente autenticado no sistema.
