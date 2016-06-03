@@ -9,7 +9,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 25/05/2016| 1.0 |Elaboração do documento |Victor Fernandes
 
-#### 1. Caso de Uso: UC06 - Efetuar Cadastro
+#### 1. Caso de Uso: UC06 - Enviar Mensagem
 
 ##### 1.2 Breve Descrição
 
