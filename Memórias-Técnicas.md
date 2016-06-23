@@ -10,3 +10,5 @@ Segundo Larman, registros das decisões arquiteturais, das alternativas de solu�
 
 **Pendências:** Não se aplica.
 
+**Alternativas:** Não foram consideradas outras alternativas.
+
