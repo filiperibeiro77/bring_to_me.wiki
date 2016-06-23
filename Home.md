@@ -23,6 +23,7 @@ Victor Fernandes|[@victorhmf](https://github.com/victorhmf)
 * [[Documento de Arquitetura]]
 * [[Folha de Estilo]]
 * [[Política de Utilização do Git]]
+* [[Memórias Técnicas]]
 
 ### Iterações
 
