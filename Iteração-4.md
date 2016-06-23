@@ -11,4 +11,4 @@
 
 [Diagrama de Casos de Uso]()
 
-[Modelo de Banco de Dados](https://github.com/filiperibeiro77/bring_to_me/wiki/Modelo-de-Banco-de-Dados---3%C2%AA-Itera%C3%A7%C3%A3o)
+[Modelo de Banco de Dados](https://github.com/filiperibeiro77/bring_to_me/wiki/Modelo-de-Banco-de-Dados---4%C2%AA-Itera%C3%A7%C3%A3o)
