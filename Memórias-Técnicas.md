@@ -12,3 +12,33 @@ Segundo Larman, registros das decisões arquiteturais, das alternativas de solu�
 
 **Alternativas:** Não foram consideradas outras alternativas.
 
+#### MT02 - 
+
+**Fator de Significância Arquitertural:**
+
+**Solução:**
+
+**Pendências:**
+
+**Alternativas:**
+
+#### MT03 - 
+
+**Fator de Significância Arquitertural:**
+
+**Solução:**
+
+**Pendências:**
+
+**Alternativas:**
+
+#### MT04 - 
+
+**Fator de Significância Arquitertural:**
+
+**Solução:**
+
+**Pendências:**
+
+**Alternativas:**
+
