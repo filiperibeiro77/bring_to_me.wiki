@@ -34,13 +34,13 @@ Segundo Larman, registros das decisões arquiteturais, das alternativas de solu�
 **Alternativas:** Não foram consideradas outras alternativas.
 
 
-#### MT04 - 
+#### MT04 - Demanda para controle de envio de mensagens
 
-**Fator de Significância Arquitertural:**
+**Fator de Significância Arquitertural:** No que se refere ao envio de mensagens, observa-se que quando se pretende enviar uma resposta, se deve centralizar a mensagem com as mensagens outrora enviadas pois há o risco de se perder informação ocorrendo um "telefone sem fio". Isso ocorre pois há a possibilidade de que mais de uma instância da classe chat ser criada, quebrando o host. A aplicação deve conter mecânismos que garantam que uma resposta seja enviada para a conexão que já foi estabelecida. 
 
-**Solução:**
 
-**Pendências:**
+**Solução:** Sugere-se o uso do padrão de projeto **Singleton**. Sendo este padrão de categoria criacional garante que a classe determinada será de instância única, ou seja, só existira uma. Essa abordagem consiste em uma verificação a nível de código onde se analisa se a instância atual é nula, caso seja, há o retorno de uma nova instâcia de chat, caso a instância não seja nula deve ser desabilitada.
 
-**Alternativas:**
+**Pendências:** Não se aplica.
 
+**Alternativas:** Não foram consideradas outras alternativas.
