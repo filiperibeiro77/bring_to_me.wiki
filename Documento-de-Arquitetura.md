@@ -92,8 +92,19 @@ Os casos de uso que servem para dar uma melhor visão da arquitetura são:
 
 -----------
 #### 7. Visão de Dados
-Neste modelo é apresentadoum modelo que representa as entidades e relacionamentos no banco de dados. Ao longo das iterações, conforme o produto é evoluido esse modelo se tornará mais complexo e robusto
+Neste modelo é apresentado um modelo que representa as entidades e relacionamentos no banco de dados. Ao longo das iterações, conforme o produto é evoluido esse modelo se tornará mais complexo e robusto
 
 [**Modelo de Banco de Dados**](https://github.com/filiperibeiro77/bring_to_me/wiki/Modelo-de-Banco-de-Dados---4%C2%AA-Itera%C3%A7%C3%A3o)
 
+
 -----------
+#### 8. Visão de Implementação
+A aplicação será executada em um computador pessoal operando o Sistema Operacional Debian Jessie. Como aplicação Rails, será utilizado uma máquina virtual Vagrant como ambiente de execução da aplicação, onde será executado um arquivo .deb contendo a aplicação.
+
+Para executar o arquivo .deb no computador, deve ser criado um pacote contendo o código que iniciará a aplicação e automatizará a instalação. 
+
+Para a utilização do banco de dados pela aplicação, deve ser instalado o Banco de Dados SQlite e executado o script para a criação do banco de dados e popular as entidades.
+
+A Figura abaixo mostra a visão de implantação descrita:
+
+![](http://i.imgur.com/T8FmMVv.png)
