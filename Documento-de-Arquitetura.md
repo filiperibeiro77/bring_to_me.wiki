@@ -49,7 +49,7 @@ Como já foi citado, a estrutura utilizada MVC, sendo que na imagem abaixo é po
 O pacote da _model_ serve para fornecer as características iniciais de cada entidade do software. Cada _model_ possuirá uma _controller_ que fará com que os atributos inicialmente inseridos dentro do contexto da _model_ sejam manipulados, além dos próprios atributos servirem de insumo para operações mais lógicas dentro da aplicação.
 
 
-![](http://i.imgur.com/Tq5NeGV.png)
+![](http://i.imgur.com/eQ4xiIC.png)
 
 ###### 4.2.2 _Controller_
 O pacote da _controller_ terá a responsabilidade de executar as decisões lógicas do software. Cada _controller_ deve ser ligada a uma _model_, e seus métodos precisam ter o nome exatamente igual a _view_ que ele é associado.
