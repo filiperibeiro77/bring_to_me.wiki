@@ -49,16 +49,18 @@ Como já foi citado, a estrutura utilizada MVC, sendo que na imagem abaixo é po
 O pacote da _model_ serve para fornecer as características iniciais de cada entidade do software. Cada _model_ possuirá uma _controller_ que fará com que os atributos inicialmente inseridos dentro do contexto da _model_ sejam manipulados, além dos próprios atributos servirem de insumo para operações mais lógicas dentro da aplicação.
 
 
-![](http://i.imgur.com/MyYbrlq.png)
+![](http://imgur.com/eQ4xiIC)
 
 ###### 4.2.2 _Controller_
 O pacote da _controller_ terá a responsabilidade de executar as decisões lógicas do software. Cada _controller_ deve ser ligada a uma _model_, e seus métodos precisam ter o nome exatamente igual a _view_ que ele é associado.
 
 
-![](http://i.imgur.com/WjE27DN.png)
+![](http://imgur.com/pzwFOlC)
 
 ###### 4.2.3 _View_
 Como dito anteriormente, a camada de visão é responsável por estabelecer uma interação com o usuário final. Com isso, a _view_ acaba sendo um dos pacotes mais importantes de nossa arquitetura, além de pertencer a uma das três camadas principais da aplicação. No padrão da plataforma usada (rails) cada _model_ possui um subpacote dentro do pacote de _views_ sendo que as controllers fazem os devidos procedimentos para cada interação.
+
+![](http://imgur.com/Tq5NeGV)
 
 ###### 4.2.4 _Database_
 Este pacote têm como característica de subpacote mais importante o _migrate_, que como já dito, conterá os arquivos que promoverão as mudanças da aplicação no banco de dados.Há também um arquivo _seed_ que têm como principal objetivo persistir alguns objetos no banco de dados, serve como um pequeno _parser_
