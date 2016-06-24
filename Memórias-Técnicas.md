@@ -12,15 +12,16 @@ Segundo Larman, registros das decisões arquiteturais, das alternativas de solu�
 
 **Alternativas:** Não foram consideradas outras alternativas.
 
-#### MT02 - 
+#### MT02 - Demanda para controle das sessões do usuário
 
-**Fator de Significância Arquitertural:**
+**Fator de Significância Arquitertural:** No contexto relativo a criação de novas instâncias das classes gerenciadoras das sessões, observa-se que é possível que sejam criadas mais de uma instância referente ao login toda vez que a mesma funcionalidade for acionada. Porém, não faz sentido com que um usuário do sistema tenha acesso a mais de uma sessão dentro do sistema, e a propria aplicação deve prover mecanismos para que isso nunca ocorra.
 
-**Solução:**
+**Solução:** Sugere-se o uso do padrão de projeto Singleton. Sendo este padrão de categoria criacional garante que a classe determinada será de instância única, ou seja, só existira uma. Essa abordagem consiste em uma verificação a nível de código onde se analisa se a instância atual é nula, caso seja, há o retorno de uma nova instâcia, caso a instância não seja nula deve ser desabilitada a funcionalidade de criar uma nova sessão e automaticamente habilitar a de exclusão da sessão.
 
-**Pendências:**
+**Pendências:** Não se aplica.
 
-**Alternativas:**
+**Alternativas:** Não foram consideradas outras alternativas.
+
 
 #### MT03 - 
 
