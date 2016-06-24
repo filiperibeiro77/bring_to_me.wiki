@@ -64,10 +64,13 @@ Como dito anteriormente, a camada de visão é responsável por estabelecer uma 
 
 ###### 4.2.4 _Database_
 Este pacote têm como característica de subpacote mais importante o _migrate_, que como já dito, conterá os arquivos que promoverão as mudanças da aplicação no banco de dados.Há também um arquivo _seed_ que têm como principal objetivo persistir alguns objetos no banco de dados, serve como um pequeno _parser_
+
 ![](http://i.imgur.com/elzN4Ju.png)
 
 ###### 4.2.5 _Test_
 No pacote _test_, como o nome sugere, são alocados os arquivos de testes, organizados por subpacotes similares aos contidos na pasta app, porém sem um pacote para _views_. Os testes para _models_ são chamados unitários, já os testes das _controllers_ são chamados de testes funcionais.
+
+
 ![](http://i68.tinypic.com/124tq9t.png)
 
 -----------
@@ -91,6 +94,6 @@ Os casos de uso que servem para dar uma melhor visão da arquitetura são:
 #### 7. Visão de Dados
 Neste modelo é apresentadoum modelo que representa as entidades e relacionamentos no banco de dados. Ao longo das iterações, conforme o produto é evoluido esse modelo se tornará mais complexo e robusto
 
-[**Modelo de Banco de Dados**](https://github.com/filiperibeiro77/bring_to_me/wiki/Modelo-de-Banco-de-Dados---2%C2%AA-Itera%C3%A7%C3%A3o)
+[**Modelo de Banco de Dados**](https://github.com/filiperibeiro77/bring_to_me/wiki/Modelo-de-Banco-de-Dados---4%C2%AA-Itera%C3%A7%C3%A3o)
 
 -----------
