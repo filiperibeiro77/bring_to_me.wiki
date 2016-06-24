@@ -94,6 +94,8 @@ Os casos de uso que servem para dar uma melhor visão da arquitetura são:
 #### 7. Visão de Dados
 Neste modelo é apresentado um modelo que representa as entidades e relacionamentos no banco de dados. Ao longo das iterações, conforme o produto é evoluido esse modelo se tornará mais complexo e robusto
 
+![](http://imgur.com/wkVW6zp.png)
+
 [**Modelo de Banco de Dados**](https://github.com/filiperibeiro77/bring_to_me/wiki/Modelo-de-Banco-de-Dados---4%C2%AA-Itera%C3%A7%C3%A3o)
 
 
