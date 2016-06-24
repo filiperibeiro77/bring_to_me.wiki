@@ -5,9 +5,9 @@
 
 [Plano de Iteração]()
 
-[Modelo de Domínio]()
+[Modelo de Domínio](https://github.com/filiperibeiro77/bring_to_me/wiki/Modelo-de-Dom%C3%ADnio---4%C2%AA-Itera%C3%A7%C3%A3o)
 
-[Diagrama de Classes]()
+[Diagrama de Classes](https://github.com/filiperibeiro77/bring_to_me/wiki/Diagrama-de-Classes---4%C2%AA-Itera%C3%A7%C3%A3o)
 
 [Diagrama de Casos de Uso]()
 
