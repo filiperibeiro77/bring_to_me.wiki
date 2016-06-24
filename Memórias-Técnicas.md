@@ -23,15 +23,16 @@ Segundo Larman, registros das decisões arquiteturais, das alternativas de solu�
 **Alternativas:** Não foram consideradas outras alternativas.
 
 
-#### MT03 - 
+#### MT03 - Demanda para controle de notificações do usuário
 
-**Fator de Significância Arquitertural:**
+**Fator de Significância Arquitertural:** No contexto da aplicação, observa-se que quando um usuário recebe uma nova mensagem, o mesmo deve ser notificado. A preocupação está em como alertar o objeto usuário quando uma nova instância de mensagem é criada.
 
-**Solução:**
+**Solução:** Sugere-se o uso do padrão de projeto Observer. Sendo este padrão de categoria comportamental, ele garante que quando um objeto muda de estado, todos os seus dependentes sejam notificados, ou seja, quando uma nova instância de mensagem é criada, o objeto usuário a quem a mensagem se referia, é notificado.
 
-**Pendências:**
+**Pendências:** Não se aplica.
 
-**Alternativas:**
+**Alternativas:** Não foram consideradas outras alternativas.
+
 
 #### MT04 - 
 
