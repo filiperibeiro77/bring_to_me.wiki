@@ -100,7 +100,7 @@ Neste modelo é apresentado um modelo que representa as entidades e relacionamen
 
 
 -----------
-#### 8. Visão de Implementação
+#### 8. Visão de Implantação
 A aplicação será executada em um computador pessoal operando o Sistema Operacional Debian Jessie. Como aplicação Rails, será utilizado uma máquina virtual Vagrant como ambiente de execução da aplicação, onde será executado um arquivo .deb contendo a aplicação.
 
 Para executar o arquivo .deb no computador, deve ser criado um pacote contendo o código que iniciará a aplicação e automatizará a instalação. 
