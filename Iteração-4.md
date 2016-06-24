@@ -9,6 +9,6 @@
 
 [Diagrama de Classes](https://github.com/filiperibeiro77/bring_to_me/wiki/Diagrama-de-Classes---4%C2%AA-Itera%C3%A7%C3%A3o)
 
-[Diagrama de Casos de Uso]()
+[Diagrama de Casos de Uso](https://github.com/filiperibeiro77/bring_to_me/wiki/Diagrama-de-Casos-de-Uso---4%C2%AA-Itera%C3%A7%C3%A3o)
 
 [Modelo de Banco de Dados](https://github.com/filiperibeiro77/bring_to_me/wiki/Modelo-de-Banco-de-Dados---4%C2%AA-Itera%C3%A7%C3%A3o)
